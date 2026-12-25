@@ -1,15 +1,515 @@
 {
-  "fetched_at": "2026-12-25 15:10:40",
+  "fetched_at": "2026-12-25 22:55:35",
   "items": [
     {
-      "title": "石巻市北上地区にジャンボ門松 帰省者を出迎え 宮城（khb東日本放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2MweThXd25MQVRZYll4Y0dEaXdDTmNlNnVNcXpSWXRuendpTzZzcUlsNmhNY1lnTjZWNVg5ZkVTRTVKT3I0bVM3aEhXVkdZVzVkZHhfQXM5WG8wNE9aMkpYeXV1dDVWQzlLaFBkS240OVBCdlNFVjNUaGtqTHlVOFk1MjRmYnE2R3Qyd0VR?oc=5",
-      "date": "12/25 13:23",
-      "pub_ts": 1798172629.0,
+      "title": "【東北地方 大雪情報】宮城・福島・青森・岩手・山形・秋田 26日〜27日にかけ氷点下39度以下の寒気流入へ JPCZでドカ雪のおそれ 【雪などのシミュレーション掲載】（ｔｙｓテレビ山口） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtc05XVjJpS2s3RWhvRm05ZG5SMEFBOU5WQVhfeW1nYndtMFVYN3A4QUhYeXNYLUZ2VllTV0l1STV3cE0zV0k3a1RBZXVWbTk1QXRucnpLX0JNQTNFOW5WTklhbmZDSUhQY0V3R0lXYTRtRVNOLXctVmZ6VlY0MVE?oc=5",
+      "date": "12/25 22:45",
+      "pub_ts": 1798206330.0,
       "summary": "",
       "source": "Yahoo!ニュース",
       "source_key": "yahoo",
       "emoji": "🗞️"
+    },
+    {
+      "title": "大崎市で車同士が正面衝突 1人が心肺停止＜宮城・大崎＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/f3645ff7b5c9882203c6a9c7d6da72cd3a9b7e20?source=rss",
+      "date": "12/25 22:39",
+      "pub_ts": 1798205941.0,
+      "summary": "事故があったのは、大崎市松山千石の県道19号です。警察によりますと、25日午後6時半頃、大崎市松山千石の県道19号で軽乗用車と乗用車が正面衝突する事故がありました。この事故で、軽乗用車の運転手が心肺停",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
+    },
+    {
+      "title": "「北海道・三陸沖後発地震注意情報」特別な備えの呼びかけ終了(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/feea693e4180c4bfb66b25b2cdb3eb2f2491f8a6?source=rss",
+      "date": "12/25 22:37",
+      "pub_ts": 1798205832.0,
+      "summary": "12月18日の地震により発表されていた「北海道・三陸沖後発地震注意情報」に伴う「特別な備え」の呼びかけは25日午後10時で終了しました。仙台管区気象台は、千島海溝・日本海溝沿いでは、平常時においても大",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "軽乗用車と乗用車が衝突　高齢女性が心肺停止　宮城・大崎市(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/852a9a53781cbd81d988b2fa452ee2e0ac22b954?source=rss",
+      "date": "12/25 22:09",
+      "pub_ts": 1798204150.0,
+      "summary": "２５日夕方、宮城県大崎市の県道で軽乗用車と乗用車が衝突し、軽乗用車に乗っていた女性が心肺停止となっています。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
+    },
+    {
+      "title": "１８日に北海道東方沖で 発生した地震に伴う「北海道・三陸沖　後発地震注意情報」呼び掛け期間終了　宮城(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/4d5a683e4250b16e472952ec8f072d0e7b767358?source=rss",
+      "date": "12/25 22:01",
+      "pub_ts": 1798203668.0,
+      "summary": "１２月１８日に北海道東方沖で発生した地震を受け、気象庁は「北海道・三陸沖 後発地震注意情報」を発表していましたが、２５日午後１０時をもって特別な呼び掛け期間は終了となりました。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
+    },
+    {
+      "title": "フィギュア全日本選手権 女子SP・仙台市出身の千葉百音は7位 厳しい船出に「本当に悔しい」 - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IcExHckdneS1YS1ZaYUtoTnFOZy1WTGRaN1FNbUQ3bHFOVnphbGdxQzE3YWhJdTJNZlVCNHAweDdIMTVEY1R6RWNnNTlobmZUQ21kQWd5YnloS2s?oc=5",
+      "date": "12/25 21:48",
+      "pub_ts": 1798202897.0,
+      "summary": "",
+      "source": "河北新報",
+      "source_key": "kahoku",
+      "emoji": "📰"
+    },
+    {
+      "title": "龍宮城が“カリスマの宿題”に挑戦する地上波初冠番組、MCは兄貴的存在の超特急・カイ（音楽ナタリー） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xWHl4bGptXzhmY3FGX3lMMFhjSXdjeUpyVHBWWjRyYVpJOTh2M0U1ejFTYUNWbW9YYjBsblkxWjg2a2x3UUlnLXB5eGdpUnlDWTdWTUdIbVkwUHYwWlBGTW5HbEE4THJXWXB4b2JKZDBFODU1NkROT0lLXzZMVWM?oc=5",
+      "date": "12/25 21:10",
+      "pub_ts": 1798200610.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "野球で「殺、死、盗」使いません 宮城県高野連、用語を置き換え（共同通信） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00dGIxUXV2WnpGOXlUUWdJczJtMEM3bHlmWmRyaVFqSEdPN1FBNzVyZ28tMm9Pal8yUTY3SUlJYjFKTjU4S0ZoaXh2Q0swSzhXbGY0aExFQkNBTFVxQlJRZHNPU1BhYzMzVzlYUVZ6ZEJBV004RWNoREV3SjJBRWc?oc=5",
+      "date": "12/25 21:02",
+      "pub_ts": 1798200129.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "2011年設立の受精卵生産業者　特別清算開始命令を受ける　負債総額は約2億4400万円(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/9100c135dcb71b5b9d2bc70ab05effc5f1c313c0?source=rss",
+      "date": "12/25 21:00",
+      "pub_ts": 1798200034.0,
+      "summary": "帝国データバンクによりますと、特別清算開始命令を受けたのは、仙台市青葉区の受精卵生産業者「ノースブル」です。2011年設立の「ノースブル」は、黒毛和牛の採卵から凍結受精卵の生産、乳牛への受精卵移植を行",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "龍宮城、初の地上波冠番組『龍宮城のカリスマの宿題』放送決定 MCは超特急・カイ「ぜひ力になりたい」（オリコン） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DYUdLeGlSbVhac0xxQUNOUnYwek9XNG4xZEp6Ui1qdWN5RlRhY215Wi0zV2hSZTEwYjRnODk3czZjZXlfN2poaWtvRnNKUWlySDJuejJYdVZPN04yeXV4bFRvbnNGak94MVFUZTdBSFAzcjlBUDZuZHBNRlZxd1k?oc=5",
+      "date": "12/25 21:00",
+      "pub_ts": 1798200000.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "【速報】軽乗用車と乗用車が正面衝突か　70代の女性が心肺停止状態　宮城・大崎市(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/febb7b24b94693a58794264386d27021f5800500?source=rss",
+      "date": "12/25 20:35",
+      "pub_ts": 1798198523.0,
+      "summary": "25日午後6時半頃、宮城県大崎市松山千石の県道で、軽乗用車と乗用車が衝突する事故がありました。警察などによりますと、この事故で軽乗用車に乗っていた70代の女性が意識不明の状態で市内の病院に運ばれました",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "「死」「殺」含む野球用語を不使用へ…宮城県高野連が見直し決定「死球→HP」街の声は「考えすぎ」「変えた方がいい」と賛否【Nスタ解説】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xQVRJOTVhQXRjcWtoZzlBNmFBZ1FXRjctZGU2T3l5anA3UmptM3NpYVR3NlkzQk13Q3FJY2pnZ3QyUkMzY0JIcXlCOElTXzVBWTZUZkprNUpiaFVKcXYtWnZsT1FPNm1aNnpHUHM5aGJNbnF1VC1hLVFhenZjVlE?oc=5",
+      "date": "12/25 20:30",
+      "pub_ts": 1798198234.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "病棟に歌声と笑顔のクリスマス 入院中の中高生8人が交流 宮城・名取の県立精神医療センター ＜ほっとタイム - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hQVk2QndBcTJqUk1Ydk9CcWwxTmlvT1lSNktHZG9waDhHMklsN2syUkRQMzg2Y09tWjNVeXFOelBULV9MVVRwNUxSUWo3MGd0RlA2Q1pjTEZ1cFk?oc=5",
+      "date": "12/25 19:48",
+      "pub_ts": 1798195734.0,
+      "summary": "",
+      "source": "河北新報",
+      "source_key": "kahoku",
+      "emoji": "📰"
+    },
+    {
+      "title": "雪で宮城のＪＲ在来線に乱れ 一部見合わせや運休も　約６３８０人に影響　東北新幹線は通常通り運行(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/e580155e70a90f21aba6d9063618cebcd11eedd3?source=rss",
+      "date": "12/25 19:36",
+      "pub_ts": 1798194961.0,
+      "summary": "１２月２５日、雪の影響で交通機関にも乱れが出ています。東北本線と仙石東北ライン、気仙沼線では雪の重みによって竹が倒れた影響で、上下線の一部区間で運転を見合わせています。仙石線は一部の列車で運休と遅れが",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
+    },
+    {
+      "title": "「緊張感ある危機管理が続いた１年」宮城・村井知事が職員をねぎらう　年末の挨拶を仕事納め前に前倒し(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/a71e28b345c23401065557a4d3398f5e4a9573e7?source=rss",
+      "date": "12/25 19:36",
+      "pub_ts": 1798194961.0,
+      "summary": "宮城県庁では１２月２５日、村井知事が２０２６年を振り返り、職員の労をねぎらいました。県庁の仕事納めは２８日ですが、２０２６年は２８日に休暇を取る職員が多いことから、知事による年末の挨拶が２５日に前倒し",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
+    },
+    {
+      "title": "東北電力 ２０２７年２月請求分の電気料金は８８０１円　前の月より７９８円安く　２カ月連続の値下がり(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/3b6f77489d3c9994e16da27e9b82eb3fa47bf8d8?source=rss",
+      "date": "12/25 19:36",
+      "pub_ts": 1798194961.0,
+      "summary": "東北電力の２０２７年２月請求分の電気料金は平均的な世帯で８８０１円と、２カ月連続の値下がりとなります。東北電力によりますと、２０２７年１月使用分で２月に請求する電気料金は、平均的なモデル世帯で前の月よ",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
+    },
+    {
+      "title": "「北海道・三陸沖後発地震注意情報」２５日午後１０時に解除へ　宮城など、解除後も備え継続を呼びかけ(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/eae7433b386c704a3d44a69ffed2254abdc2e421?source=rss",
+      "date": "12/25 19:36",
+      "pub_ts": 1798194961.0,
+      "summary": "宮城県などに出されている「北海道・三陸沖後発地震注意情報」に伴う特別な備えの呼びかけは、新たな大きな地震が発生しなければ、１２月２５日午後１０時に終了となります。一方、呼びかけが終了した後も日頃の備え",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
+    },
+    {
+      "title": "「歌会始の儀」に宮城県内から２人の短歌が選ばれる　最年少１３歳・仙台の中２と東松島の中学校教員(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/298d41acfe280c80cd2cce3b41dfa9e83fd79ac4?source=rss",
+      "date": "12/25 19:36",
+      "pub_ts": 1798194961.0,
+      "summary": "新年恒例の宮中行事「歌会始の儀」に、宮城県内からは２人の短歌が選ばれました。このうち、仙台市の中学２年生は今回の最年少です。今回の最年少・１３歳で選ばれたのは、仙台市立田子中学校２年の鷄德幸子さんです",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
+    },
+    {
+      "title": "「客引きイコールぼったくり」変わりゆく仙台・国分町　３１０万円被害も…トクリュウ流入と撲滅への戦い(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/34502def8171e50a9a34563ada2308cc0f1b3445?source=rss",
+      "date": "12/25 19:36",
+      "pub_ts": 1798194961.0,
+      "summary": "国分町などで横行する客引きを撲滅しようと、今年６月から仙台市が委託した警備会社による巡回が始まりました。対策強化の背景にあるのは、近年相次ぐようになった悪質な「ぼったくり」被害と、国分町に流れ込み続け",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
+    },
+    {
+      "title": "【宮城県】12/26の天気予報（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNHBVb3M0ZmtKcnRESDlUVlhsNl9ucGdsY2NXRG9MSzN6Z1d0VDN0aG1xVWkzVVFLbVFqQkJRZ2ltYlB6djFxTEhfLXo4R1VxaUYwX1l0NDRkc2Fjc0FFaDVWMFVpSVFQTjdLS0FWbHJPMWhfTEZwNmhJdGJXWlE?oc=5",
+      "date": "12/25 19:30",
+      "pub_ts": 1798194645.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "仙台のソープランド「マリン千姫」違法営業で初公判 3被告が起訴内容認める「分かっていたが、チャレンジしようと…」 - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zeXpHZUt4Wl80WHVNb1Y4V2RTa0ZkbnFkQ080aE03Skp2YkFCLUpFbHZNQ3lEVlVjYTkzUFo2Q1ZFLUloTVJmcWoxdGVINEd6TkNPZTVucWotN1E?oc=5",
+      "date": "12/25 19:15",
+      "pub_ts": 1798193751.0,
+      "summary": "",
+      "source": "河北新報",
+      "source_key": "kahoku",
+      "emoji": "📰"
+    },
+    {
+      "title": "「BIGな鶏ねぎま串」桜久楽亭（宮城県登米市）＜イチオシ！＞ - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0NEs0Wk81RVczOFNGNE0xQ3dpLUdxZWFTVXAyUkNuNE5VMHlVeDRNS3k5UjFWSDJhcXZzd252ZkZCRXEwb3JuVUwxT19pNzFjQmFpcm54eDQzOGs?oc=5",
+      "date": "12/25 19:15",
+      "pub_ts": 1798193700.0,
+      "summary": "",
+      "source": "河北新報",
+      "source_key": "kahoku",
+      "emoji": "📰"
+    },
+    {
+      "title": "辛くなくても美味しいかも 仙台辛味噌ラーメン セブンイレブン新作本音レビュー（セブンイレブンに魂を売った男） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS0xCejc4V2ZFMjJuU0tJTHFDZzRZVy10enBHUEpwdzFOTmNuTkFKM3RCaDB5LWlVbFhLUGR5QUhDWExpU2tZYTZ1SjJtUjA3eGlHZkg3cURKWXl0RGpRSDJTNUpwS1Yyd0pGOEdrVFFCWTVSM0lYeXZwaUc5WThvNlpGZUl6VE5l?oc=5",
+      "date": "12/25 19:01",
+      "pub_ts": 1798192871.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "少子化による学校再編 閉校迫る唐桑中と地域の姿＜宮城・気仙沼＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/d5f0ac0ab9e32613d4b69f86f873a823b7846717?source=rss",
+      "date": "12/25 18:59",
+      "pub_ts": 1798192741.0,
+      "summary": "1年を振り返る特集、12月25日が最後です。2026年、県内では高校の再編案が示されるなど、少子化による教育環境の変化が鮮明になりました。こうした中、2027年3月に統廃合となる気仙沼市の唐桑中学校。",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
+    },
+    {
+      "title": "死球など用語置き換え 宮城高野連 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YOVE0VFVEcVBfdnlrWmFrV2JFT2pfNklEOVZiWVBKWkcxX254QXJBRG9SSEFOR2hCckJJMlJGWkxUYmFfdVJKaEVsNmoybjBQ?oc=5",
+      "date": "12/25 18:48",
+      "pub_ts": 1798192094.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "「マリン千姫」運営会社の代表ら3人 起訴内容認める 仙台 - NHKニュース",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaEIyUjBraHR4bDRlZEtEMzlGQ1ZJMFZXeS01RHZOc0dpcnJldHo1XzRETVZ3TzZsN2RUY2k4SzhXbjNjTnhUaDJTbm8yWXFsNGpUYWJJQkxzTWJhVTVJ?oc=5",
+      "date": "12/25 18:45",
+      "pub_ts": 1798191942.0,
+      "summary": "",
+      "source": "NHK東北",
+      "source_key": "nhk",
+      "emoji": "📡"
+    },
+    {
+      "title": "「女性の尊厳を害する悪質な行為」ソープランドで売春場所提供 被告 3人が起訴内容認める＜宮城・仙台＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/a6db54f2f5f586122ad56aa15ca60e560699dc1d?source=rss",
+      "date": "12/25 18:29",
+      "pub_ts": 1798190941.0,
+      "summary": "仙台市にあったソープランドで売春を行う場所を提供したとして、売春防止法違反の罪に問われた運営会社の役員ら3人の裁判が始まりました。3人は起訴内容を認めました。起訴状などによりますと、青葉区一番町にあっ",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
+    },
+    {
+      "title": "「手続きを把握しておらず、連絡をしたつもりだった」無断欠勤19日間などで　町職員3人を停職や戒告の懲戒処分、厳重注意　宮城・利府町(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/95aa9a60e84800f760c33e039cd1df7f58b2bd64?source=rss",
+      "date": "12/25 18:27",
+      "pub_ts": 1798190837.0,
+      "summary": "宮城県利府町は12月25日付で、職員2人をそれぞれ停職と戒告の懲戒処分、1人を厳重注意としました。このうち停職処分を受けた1人は、無断欠勤を繰り返していたということです。利府町によりますと、保健福祉部",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "死・殺・刺など使わず指導 宮城県高野連が野球用語を見直し＜宮城＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/d79e667e6c335c9142a570ad8280b7ab52c92d24?source=rss",
+      "date": "12/25 18:25",
+      "pub_ts": 1798190701.0,
+      "summary": "宮城県高野連は12月25日の会議で、教育的な配慮から野球用語の見直しを決めました。「死」「殺」などの文字を含んだ言葉を使わず指導にあたるとしています。12月25日、県内75校の監督が参加する県高野連の",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
+    },
+    {
+      "title": "「久々にこんなに降ってびっくり」平野部でも大雪 JR在来線に影響＜宮城＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/04f708ea63c68e6b4122e592cddb7fed704d6712?source=rss",
+      "date": "12/25 18:22",
+      "pub_ts": 1798190521.0,
+      "summary": "12月25日の県内は平野部も含めて雪が降り積もり、大雪になっている所もあります。現在もJRの在来線に影響が出ていて、12月26日にかけては路面凍結に注意が必要です。12月25日正午過ぎの大崎市古川です",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
+    },
+    {
+      "title": "泉区役所新庁舎で市民見学会＜宮城・仙台＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/490821913e72922bb52ac56b237069fc1ace1c57?source=rss",
+      "date": "12/25 18:12",
+      "pub_ts": 1798189921.0,
+      "summary": "2027年1月の開庁を前に、泉区役所の新庁舎で市民見学会が開かれました。2026年10月に完成した泉区役所の新庁舎。実は12月25日、宗さんが泉区役所の1日区長を務め、市民のみなさんと見学会に参加しま",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
+    },
+    {
+      "title": "「ゆ～とぴあ温泉 YU NO WA -湯の輪-」が明日オープン！ - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ySVFqUVVGUXpYSWdsNFZKTEppaWhsaFZpaGJfUHBoWDN3d1luRG9MdGNFd2MwckhhSDNGWi1nUkY3aWxDZzlnZkNhQm80S1ZmeG40Zl80dFlzcEpz?oc=5",
+      "date": "12/25 17:58",
+      "pub_ts": 1798189090.0,
+      "summary": "",
+      "source": "仙台つーしん",
+      "source_key": "tushin",
+      "emoji": "🍜"
+    },
+    {
+      "title": "3875回 売春場所を女性従業員らに提供　ソープランド「マリン千姫」元経営者ら男3人の初公判　起訴内容を認める(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/a9304126bbe8f44f97ce905501ccbdd4da0bcdad?source=rss",
+      "date": "12/25 17:49",
+      "pub_ts": 1798188552.0,
+      "summary": "仙台市内のソープランドで、従業員の女性に売春を行う場所を提供した罪に問われている元経営者の男ら3人の裁判が仙台地方裁判所で始まり、3人は起訴内容を認めました。裁判は即日結審し、検察は元経営者の男に拘禁",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "宮城・公立加美病院　公設民営化にむけて協定締結式　持続可能な医療体制を構築へ(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/67e288ea42d94a126ed6f13bfdd13a50b8d2590e?source=rss",
+      "date": "12/25 17:45",
+      "pub_ts": 1798188330.0,
+      "summary": "2027年4月から公設民営化される宮城県の公立加美病院と併設する保健施設について、運営を担う医療法人と行政事務組合が、持続可能な医療体制の構築などを盛り込んだ協定を交わしました。【写真を見る】宮城・公",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "インフルエンザ2週連続減…最多は宮城、最少は高知県（リセマム） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMWkpsNHpkSTRRRmtNNWt5TkIxVDZ0QXFWUWpVRldYNERXN1hWNl9pVGtmVVlzT0V4ZDZSS2F2aEIyeDVVUFI3cFBuUzdoMC01cEZCMVZCQm9aNzZZME01UnljMzFtc3hZLWI1UVZic0VrNGpQazIwUGNJZ05rc1U?oc=5",
+      "date": "12/25 17:45",
+      "pub_ts": 1798188303.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "免許情報の不正流用 宮城県警に是正求める 国民救援会県本部など - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VUy1fTlZQOFVjR3lpcldiTzVfNU50UU44Nkg5cFh1bGxKNkh1X29CQzY3cWpBRXFLVS1tdm5rejhHaFktTlNpd19SOS1xYWhhLWJfVnVveDRhMDQ?oc=5",
+      "date": "12/25 17:45",
+      "pub_ts": 1798188300.0,
+      "summary": "",
+      "source": "河北新報",
+      "source_key": "kahoku",
+      "emoji": "📰"
+    },
+    {
+      "title": "宮城県庁で仕事納めを前に　村井嘉浩知事が職員に感謝のあいさつ　年始に今年の漢字とした「実」の字にも触れる(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/11e20a6289666f1787be10e4bfd6ee1d30177fd3?source=rss",
+      "date": "12/25 17:43",
+      "pub_ts": 1798188193.0,
+      "summary": "宮城県庁では村井嘉浩 知事が仕事納めの挨拶を行い、職員に感謝を述べました。漢字一文字を挙げて、1年を振り返りました。【写真を見る】宮城県庁で仕事納めを前に 村井嘉浩知事が職員に感謝のあいさつ 年始に今",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "「死球→HP」「殺せ→アウトに」高校野球用語「殺」や「死」はNGで決定　宮城県高校野球連盟(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/a5b77fceebe3de303c2f7ab8516b937c531c9194?source=rss",
+      "date": "12/25 17:29",
+      "pub_ts": 1798187353.0,
+      "summary": "宮城県高校野球連盟は「殺（さつ）」や「死（し）」といった言葉を含んだ野球用語を今後、指導の現場などで使わないとすることを決めました。【写真を見る】「死球→HP」「殺せ→アウトに」高校野球用語「殺」や「",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "大正10年創業の老舗「笹氣出版」28日に事業終了へ 仙台の総合印刷業、出版・活字文化の振興に存在感 - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTWNPMUpwSlhHZ21PclM0TnJUaWE4eVBKdUV0VFVGa0FZNkZ2WVAzbEZUVUdaRmQxYjVnNWNzREw4NVYtZVV3UDcyWkNBZ1RpbG9yQ0MwQ1M3UVU?oc=5",
+      "date": "12/25 17:00",
+      "pub_ts": 1798185600.0,
+      "summary": "",
+      "source": "河北新報",
+      "source_key": "kahoku",
+      "emoji": "📰"
+    },
+    {
+      "title": "県民会館が２０２８年１２月に閉館　解体へ　宮城(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/fb1462c33bfff2e325489e6aff93a86a256d4824?source=rss",
+      "date": "12/25 16:58",
+      "pub_ts": 1798185524.0,
+      "summary": "仙台市青葉区の県民会館が２０２８年１２月に閉館し、２０２８年度末から解体工事に入ることが決まりました。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
+    },
+    {
+      "title": "土壇場で起死回生…仙台大明成が延長戦制しウインターカップ3回戦進出、今野瑛心35得点21リバウンドの活躍 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vT2k4VGljVGRnWWtwakZ4cnRBYlkxelBYWVRsaWZGdzVCU0dyeDB5czB3T2oyMXNBN3lGQnlOOUY5Mm04TThQTWUxMVJjejdJNVROTFdlLVZ1bENWbXY5WWxuUUN0amFLOVNBWlY0WC1ETzJ6TWtXS2ZGVnc0ZE0?oc=5",
+      "date": "12/25 16:52",
+      "pub_ts": 1798185150.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "泉区役所新庁舎を市民が見学　仙台(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/02cc5f2ea2ffa73c914048510ae25eacb3d02b93?source=rss",
+      "date": "12/25 16:46",
+      "pub_ts": 1798184764.0,
+      "summary": "老朽化のため建て替えとなった泉区役所の新庁舎で、来月の開庁を前に市民見学会が開かれました。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
+    },
+    {
+      "title": "県内で雪　交通機関にも影響　宮城(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/486e6d1955723071c65b67b0301b56014e28822f?source=rss",
+      "date": "12/25 16:43",
+      "pub_ts": 1798184614.0,
+      "summary": "日本の南岸を進む低気圧の影響で県内では雪が降り続いていて交通機関にも影響が出ています。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
+    },
+    {
+      "title": "＜特集＞仙台市vs宮城県「特別市構想」権限移譲を求める歴史(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/298ba028df2814d04881a5b9e6bfc8ff6434771b?source=rss",
+      "date": "12/25 16:15",
+      "pub_ts": 1798182901.0,
+      "summary": "今年、仙台市と宮城県は「特別市構想」を巡り激しい応酬を繰り広げました。そもそも特別市とは一体何なのか。過去にもこの構想をめぐり県と市が対立してきた歴史をたどると、その課題が見えてきました。笠原記者の報",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
+    },
+    {
+      "title": "【元日放送】皇后杯JFA第48回全日本女子サッカー選手権 決勝戦【マイナビ仙台】 - NHK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2LVN2ZUpub2F4VEpCTFBISzFDVXpPRnJNOUVaR0ZIMlZRc3poM3FjbUdSbHBocThzNHM2ZDl1MF9XLWVlRmtRa3phRGtoYno0SHl4ZnhZUWtmVV85WTBIeW5PYzQ?oc=5",
+      "date": "12/25 16:01",
+      "pub_ts": 1798182084.0,
+      "summary": "",
+      "source": "NHK東北",
+      "source_key": "nhk",
+      "emoji": "📡"
+    },
+    {
+      "title": "たばこの吸い殻、10年拾い続け約50万本 仙台の落合・栗生地区で地域清掃活動続ける男性「大好きな地域がきれいになるなら苦にならない」（河北新報） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qVlFrd0dLSUlhaGp3aml5TEdwMmFxNWFfTkpVY3FtRnBZOVhuLVYtOEFPY0QwcUx0bWY0WHpPOHBhUEZlYm1rRXRJVUJDY0QzR0E5c2VVR1cxeXVUbDJBN3B4N0picnlCYlJhTm1wa0FWemJXdzBRUGZERzlPZm8?oc=5",
+      "date": "12/25 15:50",
+      "pub_ts": 1798181418.0,
+      "summary": "",
+      "source": "Yahoo!ニュース",
+      "source_key": "yahoo",
+      "emoji": "🗞️"
+    },
+    {
+      "title": "青葉神社で「仙台門松」お披露目　市役所やJR仙台駅など30か所以上に飾られる予定(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/6194114c91592f6d8a64643930dc57ea4e0a692c?source=rss",
+      "date": "12/25 15:48",
+      "pub_ts": 1798181297.0,
+      "summary": "伝統的な「仙台門松」が仙台市内の神社にも飾られ、お披露目されました。仙台市青葉区の青葉神社で行われたのは、伝統的な「仙台門松」の奉納式です。左右2本のクリの木に竹を横向きに取り付けて、門のような形を作",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
+    },
+    {
+      "title": "大雪の影響で東北本線の仙台～小牛田駅間でも運転見合わせ(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/f5df2aee29056cdacb59cd7db78fb8b07bd59150?source=rss",
+      "date": "12/25 15:42",
+      "pub_ts": 1798180921.0,
+      "summary": "JR東日本によりますと、大雪の影響で12月25日午後3時15分現在、東北本線は、藤田駅と白石駅の間と仙台駅と小牛田駅の間の上下線で運転を見合わせています。また、仙石線は、東塩釜駅と石巻駅の間の上下線で",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
+    },
+    {
+      "title": "【更新】雪の影響で宮城県内のJR東北線の一部区間と仙石東北ラインが運転を見合わせ（午後8時現在） - 河北新報オンライン",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zbldycXFncHFRM2VmeU1aRmpRNEdLUmVSeGU0Z0NGc1JtOVNySVJib1I1dlBfZW9URFJDeE1jZm1mWmdCeGplcjlmVjJHZzFwSEZMdFY4ZTNjb00?oc=5",
+      "date": "12/25 15:08",
+      "pub_ts": 1798178880.0,
+      "summary": "",
+      "source": "河北新報",
+      "source_key": "kahoku",
+      "emoji": "📰"
+    },
+    {
+      "title": "一番町に12月24日オープンしたお店があるみたい。 - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tU3U2YkdHM2szamFsQlpoakpGaWRZbXlxaUxfQVU3RVYzemtfVEI4VlFpQnBVbnhzcXUtd1IwekJZOXBOV25GUnkwVklnMngxTG9lOXE5MUsydlU5?oc=5",
+      "date": "12/25 13:58",
+      "pub_ts": 1798174681.0,
+      "summary": "",
+      "source": "仙台つーしん",
+      "source_key": "tushin",
+      "emoji": "🍜"
+    },
+    {
+      "title": "石巻市北上地区にジャンボ門松　帰省者を出迎え　宮城(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/fa47c059e6dcd17aba40116652c7a4143a5d20a0?source=rss",
+      "date": "12/25 13:23",
+      "pub_ts": 1798172629.0,
+      "summary": "今年も残すところあとわずか。石巻市の北上地区に、冬の風物詩が登場しました。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
     },
     {
       "title": "県内で大雪予報 ＪＲにも影響か 宮城（khb東日本放送） - Yahoo!ニュース",
@@ -42,24 +542,14 @@
       "emoji": "📺"
     },
     {
-      "title": "宮城大弥、13勝から7勝に減っても奪三振は34個増…同じ23登板で浮かぶ「勝ち星だけでは分からない」進化（まるスポ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SaDY3SVREYkN1YnZVQ0lybmtadVN5TjNmNzJxc1VNWXNvelQtWnZzeTJCNzFrWkFXbWhYTThYMnZTRGhsWVZWLW5EQjFqeGJuSGRJUC1GanFkMXUxc0xoLVU4SHg5NUItOG5qdlBtek5PYlVueWhJZlNrZUV1Tmc?oc=5",
-      "date": "12/25 12:40",
-      "pub_ts": 1798170023.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "来年1月開庁の仙台・泉区役所新庁舎で 市民見学会が開かれる AI窓口や幼児対象の歯科検診スペースも（tbc東北放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WUWRuSU96LS04TWt4aTI4Y1V0LWoxaVhsZkt2TVhDdHhBYTBDbmlNRGJaRE9IaE11ekZZYWFSTGRrT19TTVJ6c0l0TUYzeG4zaW9zMVdaemI1SUxFakdyOFMtU2Z1VkZmWVplUXdoSndCTmhLN19hRVlaZGgzWFk?oc=5",
+      "title": "来年1月開庁の仙台・泉区役所新庁舎で　市民見学会が開かれる　AI窓口や幼児対象の歯科検診スペースも(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/a031d84485f23bd688f7bb8c70c57a2644a2830a?source=rss",
       "date": "12/25 12:13",
       "pub_ts": 1798168394.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "2026年10月に完成し、2027年1月に開庁する泉区役所新庁舎の見学会が開かれました。【写真を見る】来年1月開庁の仙台・泉区役所新庁舎で 市民見学会が開かれる AI窓口や幼児対象の歯科検診スペースも",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
     },
     {
       "title": "【東京→仙台】牛タン・海鮮・ずんだを食べつくし、交通費も宿も含め総額2万3千円。一泊二日の節約仙台グルメ旅のススメ - Yahoo!ニュース",
@@ -72,14 +562,14 @@
       "emoji": "🗞️"
     },
     {
-      "title": "宮城県内は午後に大雪のおそれ 山沿い２５～３０センチ見込み ＪＲ全在来線で運休や遅れに注意（仙台放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DMUpLWmNYcGhTbjZ6UXdvMXpOYUNOajhJNkVQdDNNNkNBRXZXQTloejNQVUVKX0hyYlBmYWVGWUZHbmZHWHNEUUdhM0JaMzZzY0E3TXo5NURCcWd2WWh0TUdJUUtRSVcyRU4yQ1NkQVFLYmF0aXo4dUEtdkVHVWs?oc=5",
+      "title": "宮城県内は午後に大雪のおそれ　山沿い２５～３０センチ見込み　ＪＲ全在来線で運休や遅れに注意(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/65401622cc7663a68bc5af0894e492a9d88440bc?source=rss",
       "date": "12/25 12:10",
       "pub_ts": 1798168201.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "１２月２５日の宮城県内は広い範囲で雪が降り、午後は大雪となるおそれがあります。交通の乱れや建物などへの被害に注意が必要です。本州の南岸を進む低気圧の影響で、２５日の宮城県内は各地で雪やみぞれが降ってい",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
     },
     {
       "title": "クリスマスイブに卵約５０００個とケーキ　蔵王町の農業法人が高齢者施設にプレゼント〈宮城〉(仙台放送)",
@@ -92,34 +582,34 @@
       "emoji": "📺"
     },
     {
-      "title": "仙台朝市 年末年始に向けにぎわう ナメタガレイは値下がりも、サケ不漁でイクラや筋子などは高騰（tbc東北放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XYWtFQld1enk4UjJUOFRnMEpyNXVYRnFpdWNKVUVCUFlKTlQyUHhDU1BObFpfWWtyd2tyTjBSYUVDeDJhNEZsbENlQlFkRVdrcUtVZmItVFlNdF9DaUZjMThWZUlVNHIyTjB0cUpwOE5MX1VHbXYzVkxRM3kwMGs?oc=5",
+      "title": "仙台朝市　年末年始に向けにぎわう　ナメタガレイは値下がりも、サケ不漁でイクラや筋子などは高騰(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/e57fa1ee04ee96f95284d8134837f93e5e22395e?source=rss",
       "date": "12/25 12:08",
       "pub_ts": 1798168093.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "2026年も残すところ、あと1週間です。仙台市民の台所、仙台朝市では年末年始にむけ食材を買い求める人でにぎわっています。【写真を見る】仙台朝市 年末年始に向けにぎわう ナメタガレイは値下がりも、サケ不",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
     },
     {
-      "title": "宮城県警でも免許証顔写真など捜査に不正流用 弁護士らが調査結果の公表を申し入れ＜宮城＞（ミヤギテレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qcEJ6MWFDWmx5WW52TlQyZmRNT2F3Ni01NHpvWHNGUWJOcEpMc1o2Mi1mM3Ewam5pRGNOdEVxZDljYXRWZFNlWUplTkFNTi1VZFNiMEVROTNGYVh4X1hlamRoX1J6NHpNR19mbUdQWXVNRWlwR29IbHFMMjlsUWc?oc=5",
+      "title": "宮城県警でも免許証顔写真など捜査に不正流用 弁護士らが調査結果の公表を申し入れ＜宮城＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/045d9133daf3d046dcc3055e70ed3e93f127724a?source=rss",
       "date": "12/25 12:07",
       "pub_ts": 1798168021.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "宮城県警でも運転免許証の顔写真などの個人情報を捜査に不正流用していた問題で、12月25日、弁護士らが調査結果の速やかな公表を申し入れました。県警に申し入れたのは、県内の弁護士や労働組合の関係者らです。",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
     },
     {
-      "title": "高さ4.2メートルのジャンボ門松を設置＜宮城・石巻＞（ミヤギテレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVVhsS0tGWnNoVE9hcjdNTDNpYktOVUpNOERPdWg5bE1sZVRCanItOUgzVEpvazNETEo2M1pabElUMFlUdVNxb0w0cDBHM2NXeDdGdkx4WW50VWNfTmR0WXdzYnZWT093TWowVlpCSzBhREV1MFNzMktsbjJ3bkk?oc=5",
+      "title": "高さ4.2メートルのジャンボ門松を設置＜宮城・石巻＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/401fb8b9695d36fd09deb80c7008379bdf5cf7e2?source=rss",
       "date": "12/25 12:06",
       "pub_ts": 1798167961.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "石巻市北上町に12月25日、高さ4.2メートルのジャンボ門松が設置されました。ジャンボ門松は、年末年始にふるさとへ帰る人や観光客を出迎えようと、石巻観光協会が石巻市北上町の新北上大橋近くの国道沿いに1",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
     },
     {
       "title": "内陸で大雪のおそれ 県内全域に大雪・着雪注意報 在来線にも影響の可能性＜宮城＞(ミヤギテレビ)",
@@ -132,14 +622,14 @@
       "emoji": "📺"
     },
     {
-      "title": "「ラストエンペラー」シネマコンサート、4月に愛知・宮城・東京・大阪の4都市で開催（映画ナタリー） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlUzk4dTNoZENXVThEWE43NGpKcDUzLVFITTRyODBJTDBLUWR1RmpFRHVqZllYejNrN0RvbE03cFRoYlNISWZkVzR0b3F1U0gxTlA5bVRZaml2MGlLMUFNTGp0NWpKOFJGUFdERUZYa2hLalVWSXVOM1hPM2c5Z2s?oc=5",
-      "date": "12/25 12:02",
-      "pub_ts": 1798167735.0,
+      "title": "「宮城県気象解説情報（大雪）」が発表されています。 - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nSkRWRGpxb3FJWXZhRlBMRkFOeGRma2J0Tl90ZkdhNnV6dGw0T0JFdTZzNllEbXpaNk1LYVdVaHZlTEN0TXlEcDZ5cFJLQVljdXRpOGJiTDR2ZVJ2?oc=5",
+      "date": "12/25 11:58",
+      "pub_ts": 1798167521.0,
       "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "source": "仙台つーしん",
+      "source_key": "tushin",
+      "emoji": "🍜"
     },
     {
       "title": "【速報】車同士が出合い頭に衝突 うち１台が横転 ６０代女性が胸の痛みを訴え病院に搬送(仙台放送)",
@@ -152,40 +642,20 @@
       "emoji": "📺"
     },
     {
-      "title": "宮城県内は２５日大雪の恐れ ＪＲ在来線の全路線・区間で午前９時～午後６時ごろ運休や遅れの可能性（仙台放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kRDBvSlE5b2NBODl4ck9iRkVvNFp6ZGJUcEJZR082c2VlOEV5elZ2Qjc2Ql9ydDlvZy1PNkM4S2VLWHdhS2hIWEZuWUNEYmFlN2hBdUlMQ1hWMHE3QUZWbmVXa0VkWGVOV1VQVmlCbVYzcjZCTE9TX1BaUXd5RWc?oc=5",
+      "title": "宮城県内は２５日大雪の恐れ　ＪＲ在来線の全路線・区間で午前９時～午後６時ごろ運休や遅れの可能性(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/7346e4a113d4c1c6c03a0a55eb04067c053febed?source=rss",
       "date": "12/25 11:10",
       "pub_ts": 1798164602.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "【東北地方 大雪情報】宮城・福島・青森・岩手・山形・秋田 26日〜27日かけJPCZに注意!日本海側でドカ雪のおそれ 山沿いで最大50センチ、平地でも最大30センチの予想 【雪シミュレーション掲載】（ｔｙｓテレビ山口） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwckl0NHkxbzdfU3oteVA2NzZUSzRxcExNdEpaU0FpLXBlb1lHX3ZtWk15VnpPREp0dTA2Ukwza2FsZk5NTlllWWtFbEk0bmJjaEVheG1wYjEwdFExdnhKcG9Xal9idE5NZm1tWk5WTmplbDZwT1ZVWExReXlneUk?oc=5",
-      "date": "12/25 10:55",
-      "pub_ts": 1798163725.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "宮城県内は１２月２５日、大雪となる恐れがあり、ＪＲ東日本は宮城県内全ての在来線に運休や遅れの可能性があると発表しました。ＪＲ東日本によりますと、宮城県内の在来線は全ての路線と区間で、２５日午前９時から",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
     },
     {
       "title": "宮城・県民会館が2028年12月に閉館 跡地活用「可能性はいろいろ」村井嘉浩知事が会見で表明（河北新報） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QWGlHUldwbFp3WG93djVSZ1Y3MkZ5STBaUy0wN040c3lqZ3phM09PNmowNmh6VTdBVnBlQWtoSURsWG0zUlJnbTJnXy1McTFlOVNwajhuQlpxTHd0Wmp5S01md0xtMVZjN2R1dUJubUxjWkdubEdvekJCc0pMcms?oc=5",
       "date": "12/25 10:37",
       "pub_ts": 1798162630.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "公衆浴場法違反で送検の男性を起訴猶予 仙台地検気仙沼支部（河北新報） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FandGY1hQeF9SYWxfb09ZemxWVzNOT3ROVV9meF92OHhpd1RrelJGUG1lNVZUT1VjamY2Njgxdkh5RjJtVjlBYS04THpNXzJjX2Uwdkp4SU5pYkFBZThSTkRsdU1MZFFWMWxRQzhmTTNtdDB6cWt3aVZiV1ZheHc?oc=5",
-      "date": "12/25 10:37",
-      "pub_ts": 1798162620.0,
       "summary": "",
       "source": "Yahoo!ニュース",
       "source_key": "yahoo",
@@ -212,24 +682,14 @@
       "emoji": "📺"
     },
     {
-      "title": "新春の歌会始、仙台市の13歳が預選者に 「誇りと自信持って参加」（朝日新聞） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13b0xTUHVCdXo4S2dIalFxUzlTRlA3djA5RDVnMGk2NE9Rb1hELXhOb05qNVYyWUcwU0dPU3o5U1ZEMlJQU1FDcGpLcFI0eFNRbkF6Q1JmM1QtTU9qRTZ4TTZvVndxQ2NfelBPM0dGLUdMSXJiQmx3MUt4NDNrbGM?oc=5",
-      "date": "12/25 10:00",
-      "pub_ts": 1798160400.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "上野々スキー場 雪不足で今シーズン営業取りやめ 宮城・大崎市（khb東日本放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yV2VIa3VTZVZITGJnUlBibTQ3cmpBSVBJNjd3Y1BLYW1weUczOGRDcnJhVWNqU25mSkhxdzNBd0EzSkZwNUlyWjRzZ0pXWDNnX3ZSbmJDNmVUNy05SlhWeGx3X2xlTmJNY2QyRi1vWFZCYk9MWldaSUowSUlCa28?oc=5",
+      "title": "上野々スキー場　雪不足で今シーズン営業取りやめ　宮城・大崎市(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/2ac480571f710b33f6160539825e18a30f37870f?source=rss",
       "date": "12/25 09:53",
       "pub_ts": 1798160014.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "宮城県大崎市にある上野々スキー場が、今シーズンの営業を休止することを発表しました。原因は雪不足で、シーズンを通しての営業休止は開業以来初めてです。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
     },
     {
       "title": "有望だった仙台のスタートアップが特別清算開始 負債2億4400万円 - 河北新報オンライン",
@@ -262,14 +722,14 @@
       "emoji": "🗞️"
     },
     {
-      "title": "経済アナリストが激論！2027年春、群馬県と宮城県でスタートするご当地〝Suica〟は地方経済を回すプラットフォームとなるか - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKWXRiNG9OU3I1a3VMRTlaQndnUS0yMU1lUGpRaGJDdFg2bWxveG0yVThNZTRnMTRBWlFSR3BxWWpLaUd4Ykw2RlRWcFRLS3h1b2hKSXdvbmdjME9rMm95WU1lWmJYWVBmYl94U0RBYkRhNHBkYTlwbUF2bl9vYjQ?oc=5",
-      "date": "12/25 07:10",
-      "pub_ts": 1798150246.0,
+      "title": "【若林区】杜の市場で『新春初売り市』を、2027年1月2-3日に開催！ - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHRmJsa0NKcWxiMnE1bnNTSGpIZ2E1UmdRVVcwQjF4U214V1ZnZ0VIdVVPazJ0dEIxZEJjUEpVU3dJSXJOd1pWbnNEd3RwRFR2SHZZbTFWZ2QxWUQ1?oc=5",
+      "date": "12/25 07:04",
+      "pub_ts": 1798149891.0,
       "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "source": "仙台つーしん",
+      "source_key": "tushin",
+      "emoji": "🍜"
     },
     {
       "title": "《中止》【若林区】農業園芸センターで、2026年12月25日の『サンタさんと一緒にチューリップの球根を植えよう』は中止に。 - 仙台つーしん",
@@ -290,6 +750,26 @@
       "source": "TBC東北放送",
       "source_key": "tbc",
       "emoji": "📺"
+    },
+    {
+      "title": "【名取市】仙台89ERSのパブリックビューイングを、2026年12月26日に開催！ - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CWkxkRmFzem9QNkNTZXJ1V3hrSEstTTAyU2dSYlRrY3RTTW1faXRZeVRkaFBDZkxhejREUENOMlYyLXRPTEp6eVg0dWFjdnJPbkhZYzB0U25rYXAt?oc=5",
+      "date": "12/25 07:00",
+      "pub_ts": 1798149614.0,
+      "summary": "",
+      "source": "仙台つーしん",
+      "source_key": "tushin",
+      "emoji": "🍜"
+    },
+    {
+      "title": "【利府町】『キンタロー。爆笑モノマネライブ』を、2027年1月11日に開催！ - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxSlBnRVNpeXNhMXpjTU95SkE1RkhjTmVOX3NyVlpiTTNiUVF1TlBVZ2Rjblh0T1ZXSDd4X0Q0YmdBaTVULTJoTDV0YV9Fc2hxQWxIQUtCaTRvSDhw?oc=5",
+      "date": "12/25 06:59",
+      "pub_ts": 1798149559.0,
+      "summary": "",
+      "source": "仙台つーしん",
+      "source_key": "tushin",
+      "emoji": "🍜"
     },
     {
       "title": "【青葉区】一番町のタワービル裏の『バル』が、2027年1月中旬を目処に閉店に。 - 仙台つーしん",
@@ -322,40 +802,10 @@
       "emoji": "📰"
     },
     {
-      "title": "たばこの吸い殻、10年拾い続け約50万本 仙台の落合・栗生地区で地域清掃活動続ける男性「大好きな地域がきれいになるなら苦にならない」 - 河北新報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52NjRwb3dFQ3lyaHo2UDJmc2JaOURUbG5CQVNkTkdQQnZMVGdCX1dKaW90WE9JMzN1SXBmdkpVMWJPbFlNbHJYSWVYWjlfRUZKSGlUTV9wZzRiS28?oc=5",
-      "date": "12/25 06:00",
-      "pub_ts": 1798146000.0,
-      "summary": "",
-      "source": "河北新報",
-      "source_key": "kahoku",
-      "emoji": "📰"
-    },
-    {
       "title": "【仙台市青葉区】12/25 最高5℃、冷え込み、昼間は雪、夕方まで雪が続く予想【朝版】 - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqSkY4cFJVdWowdTI3NWZPQ2lOREx5ODItMVRhN25nZnZySTRrZkNPQy1LaW53eUJ2WEhZTUs5c1gxeDVXdThxWUFuSVVRcXQtNWtNM0ZLdWNpWDJsNG44RnJLcXNLSEFIMjZPdElaNi1lcC1jY0ZpUFAzcFpFSWM?oc=5",
       "date": "12/25 05:38",
       "pub_ts": 1798144730.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "【宮城県】12/25の天気予報（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xdUpwOVZHaEN1OWZMeFpBN29XaERLemVhbnhSWjRTdF9Xb2pBYW9aci1fMGZ4RlQybF92UkZTYVNFNGg0T05yZU9qRExnS25uZDcxblBEY3J0aG1xU0h2bHF1SjBsUE5ZWHNSYU13S2QtWHpKOHdfYmRxQWNIbUE?oc=5",
-      "date": "12/25 05:10",
-      "pub_ts": 1798143043.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "アトランタを訪れた仙台のラッパーPlain Jay、現地で制作した「Asayake」「Ojamashimasu」の2曲を配信（音楽ナタリー） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45VlBXN1BISVJUWHBLUU92cmlDTFZVTGpHMWtRcHAtRno3X0hXVEZLWEpjLXZyT2w1OEdROGVMbmhMclBBT0N3SEtlQ3dTQVdodTg1MkpESDVldTNjTzhiYkxaS0xCajQ2MVdiY2NWd0wtbzhmdGcxYllRYzJTYjg?oc=5",
-      "date": "12/25 00:03",
-      "pub_ts": 1798124620.0,
       "summary": "",
       "source": "Yahoo!ニュース",
       "source_key": "yahoo",
@@ -372,30 +822,10 @@
       "emoji": "📺"
     },
     {
-      "title": "【交通情報】クリスマスはJR在来線に遅れや運休の恐れ　大雪予報のため　宮城(tbc東北放送)",
-      "link": "https://news.yahoo.co.jp/articles/68bada348c38ad7bb6a777ad076dc537d16c9fa8?source=rss",
-      "date": "12/24 22:59",
-      "pub_ts": 1798120753.0,
-      "summary": "JR東日本によりますと、25日の宮城県内は大雪がみこまれるため、午前9時ごろから午後6時ごろにかけて、在来線に遅れや運休が発生する恐れがあります。区間は下記のとおりです。■東北本線郡山駅（福島）〜 一",
-      "source": "TBC東北放送",
-      "source_key": "tbc",
-      "emoji": "📺"
-    },
-    {
       "title": "仙台のシェアサイクル「ダテバイク」に新型車両 料金体系も変更へ（みんなの経済新聞ネットワーク） - Yahoo!ニュース",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wR1BZM2xBSmtXSDEyY0p0OGhkcGgzMGM3eUZ4RHVRdkZ1YnRQX2VrejRJQndNWTlZYWxrM2NxZkRNazQ4RTlTT1I0anRRMk5HU2pTQVlNd2E2aFRoX0w5dXFIUDFDcHdmR3dUUHFkbTFyaU5ESTF6WDlzdnVBMmc?oc=5",
       "date": "12/24 22:48",
       "pub_ts": 1798120102.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "仙台・鹿野小近くで「包丁のような物を持った男を見た」と通報（河北新報） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12N1hESDhrNi1zU0JkMWFQTEM2LTN4MkNjS3NablVVY2pZaDFmZE1XOUJLRzNHOEFJcG05NFNvb29pNzVEWkk0ZUo2S1FPUmpnQjRXd3l0cW82Vm5rTHpHaWtuRFBiOF9BWFc2cjI2RWdPSlpyb01CMkVZc091bUE?oc=5",
-      "date": "12/24 22:30",
-      "pub_ts": 1798119004.0,
       "summary": "",
       "source": "Yahoo!ニュース",
       "source_key": "yahoo",
@@ -420,16 +850,6 @@
       "source": "ミヤギテレビ",
       "source_key": "mmt",
       "emoji": "📺"
-    },
-    {
-      "title": "クリスマスイブに鹿野小学校周辺で刃物のようなもの持った男目撃 仙台・太白区（tbc東北放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IX1h6cWxDeTZrR3MtQXpySGlKZUw1alhhXzRuQm9LTlJKeFNZQVhRNW5sT0pKdDVZUDAyZVhqc0FiR0had1RkYTg2MUlxWmZPS1daejRIZEN3S0JiLVZQcFZ6cW0xZU5wTkNMQnZfTDNzb3BqSTBuaEFydGc1UTQ?oc=5",
-      "date": "12/24 21:47",
-      "pub_ts": 1798116432.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
     },
     {
       "title": "【倒産】「運送事業を取り巻く環境は厳しさを増し」土木・建築資材の運搬会社　破産開始決定　負債総額は2700万円(tbc東北放送)",
@@ -462,34 +882,14 @@
       "emoji": "🍜"
     },
     {
-      "title": "宮城県で最大震度1の地震 宮城県・石巻市（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvS0plbVB6b19kcTRGejVkaDc3VUI3WmZQdHk1TlB3X0FMZHNRb3RVT09iTWdmUWhLcmVUdEplR25LcGJFN3ZfUnlUcVQtc2JacVZyNkRDbmRWNExFb0lmdkNhSlM5MUxTVy12czZzZXA5TEVsVXBaRGtScTkycGs?oc=5",
-      "date": "12/24 19:50",
-      "pub_ts": 1798109427.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "【地震】宮城県内で震度1 宮城県沖を震源とする最大震度1の地震が発生 津波の心配なし（khb東日本放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZRnNkRzhZMEN3NFlHRV95U1NKYXVBbXNWM2VVTW02T3NtcVEycGV6VDFXemFaREdCd1p5aFRjQUJiLXBDQ0NtcDM4b3R4S0JwVVJQRENLcmNmQV9jTHZCc2N1LVVmWE5XQXRtbTRxZm91STRaRW1fNnU2dTRvaVk?oc=5",
+      "title": "【地震】宮城県内で震度1 宮城県沖を震源とする最大震度1の地震が発生 津波の心配なし(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/2d16093776efada54d30a3ae650f2c7b2a2ab718?source=rss",
       "date": "12/24 19:48",
       "pub_ts": 1798109339.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "宮城・大崎の上野々スキー場が雪不足で今季の営業を休止 - 河北新報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hTkNzUERWYVFiVmYxQjk4ZWlNbXA1eGxOZHJGdnZIWmRiNXRnSFlyNlFxalJqV0YzX2pobDV4RVdiMG15TFhpTFdTMEYtTzRnRFRVTUJsbzlMa28?oc=5",
-      "date": "12/24 19:19",
-      "pub_ts": 1798107594.0,
-      "summary": "",
-      "source": "河北新報",
-      "source_key": "kahoku",
-      "emoji": "📰"
+      "summary": "2026年12月24日午後7時45分ごろ",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
     },
     {
       "title": "「５０万円になります」繁華街飲食店のぼったくりに注意　被害者が語る(khb東日本放送)",
@@ -542,34 +942,34 @@
       "emoji": "🍜"
     },
     {
-      "title": "宮城県で２５日に大雪を予想 ＪＲ在来線に遅れや運休の可能性（khb東日本放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FUXhiVHZrUHNBWEoySG0tQ0p2R0FldENYb0tQWkIzYVRKbzZfRWR2aWM3SC1ua1FwZW9Sd2htR01tVjc0bWZsOTkxYy1IdDNfRnRrVURZR3FQcTYyczJGaDYyRTFTZmtWc1o4VG82QmFOd3l3eU9XQl9falJBMnc?oc=5",
+      "title": "宮城県で２５日に大雪を予想　ＪＲ在来線に遅れや運休の可能性(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/ef91752271e52fe7a6a85499fe7d955d33d9f418?source=rss",
       "date": "12/24 18:57",
       "pub_ts": 1798106269.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "宮城県では２５日に大雪が予想されていて、交通機関に影響が出る恐れがあります。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
     },
     {
-      "title": "自転車の３０代男性が車に約１０メートル引きずられ重体 運転の男（８１）を現行犯逮捕〈仙台市〉（仙台放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qTjc5Snc4eUd2LTVjOEJDSmdKTHVSbU5iUXVRZzdTT1BZQS05Uk8zXzMzR1BfOGtJVDRpeXFUN05NWk0tdG03TzV6d2JwWFpScThnY2VySkhHc2Vpc21sUGhsTDc0UnJiUFNPSFBpNktqai1GVWtEN2I1OUEzX1k?oc=5",
+      "title": "自転車の３０代男性が車に約１０メートル引きずられ重体　運転の男（８１）を現行犯逮捕〈仙台市〉(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/401c7c055730f3c727f4c32a13352dd970b7e8a4?source=rss",
       "date": "12/24 18:55",
       "pub_ts": 1798106101.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "１２月２４日午前、仙台市宮城野区で、自転車に乗っていた男性が左折してきた車にはねられ、１０メートルほど引きずられる事故があり、男性は意識不明の重体です。警察によりますと、２４日午前１０時半ごろ、宮城野",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
     },
     {
-      "title": "雪不足で１週間遅れ スプリングバレー仙台泉スキー場オープン 一部コースで営業開始（仙台放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kTkl5UUNxbXNvenJ6eWx1WHhweGM0cGxGSEVGN0pIY2J4M2h5R0NndmlzczFBazQ1XzhmT19ieGJKdzR3VFl0TUJKdXFRMXMwcHB3czlYTmNTMjVXWjJPU0l2VjhXQW5CWUdoSzlNR3c0SU1KNW00ZDYzS1Z1Nzg?oc=5",
+      "title": "雪不足で１週間遅れ　スプリングバレー仙台泉スキー場オープン　一部コースで営業開始(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/c88759800d4335db3dddad6dba8eb90c31dbe267?source=rss",
       "date": "12/24 18:55",
       "pub_ts": 1798106101.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "雪不足の影響でオープンが遅れていた仙台市泉区のスキー場では、１２月２４日、一部のコースで営業が始まりました。記者リポート「きょう、いよいよオープンした泉区のスキー場です。訪れた人たちはさっそくスキーを",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
     },
     {
       "title": "東北電力女川原発に宮城県や自治体が立ち入り調査　不具合や作業員死亡事故受け、再発防止策など確認(仙台放送)",
@@ -582,24 +982,24 @@
       "emoji": "📺"
     },
     {
-      "title": "スプリングバレー仙台泉スキー場 ７日遅れでオープン 待ちわびた初滑り（khb東日本放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IYlpMdUQ0eUl5ZVdsZmFaYVN3MDNqYzEtTU55dV9VRmhPQ3pWMlpxM0xncTBzelV6SkY2NjBVX0RYaExyRFFfN0VyZ2t4Snh3RVVYcFhvbW9nOW9DQ0ptV3c1d09rcGEtTzViT0M4LTBnTW1QYWp4ZkVOcy15SU0?oc=5",
+      "title": "スプリングバレー仙台泉スキー場　７日遅れでオープン　待ちわびた初滑り(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/7fcddc155a8fdd4d3b9dce2f2e42611a7d9295ab?source=rss",
       "date": "12/24 18:44",
       "pub_ts": 1798105461.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "仙台市泉区のスプリングバレー仙台泉スキー場では、２４日から今シーズンの営業が始まりました。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
     },
     {
-      "title": "【JR】大雪予報で 12月25日午前9時ごろから宮城県内のJR全在来線に「遅れや運休の可能性」＜宮城＞（ミヤギテレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DVFFQVEhlNk45Umh0RzJiTVpuejM3MHdIRVZTdWdsd19jMDF6UDRVeVZuNkhxM083SGVGeTRKaVNKdTAxdWhPR3V5LVd4WWpQMHVrc0VJclp0eG1Mdnd6Nm9wdVNDSjE3VUpxWUktZ3BrdUl0WlM5RXlJWjNiSDA?oc=5",
+      "title": "【JR】大雪予報で 12月25日午前9時ごろから宮城県内のJR全在来線に「遅れや運休の可能性」＜宮城＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/dee9e58b8bd34fa588e9745a435a625fe4d18ab4?source=rss",
       "date": "12/24 18:44",
       "pub_ts": 1798105441.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "JR東日本は、12月25日の大雪予報に伴い、宮城県内のすべての在来線で、遅れや運休が発生する可能性があると発表しました。仙台管区気象台によりますと、12月25日は本州の南を低気圧が進む影響で、宮城県は",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
     },
     {
       "title": "2歳のメスのホッキョクグマ「そら」が宮城から鹿児島・平川動物公園に到着 エサを食べるなど元気 一般公開は2027年1月中旬以降を目指す - Yahoo!ニュース",
@@ -612,14 +1012,14 @@
       "emoji": "🗞️"
     },
     {
-      "title": "「市民の意見聞き事業の再考を」仙台市が整備進める複合施設めぐり市民団体が署名提出＜宮城・仙台＞（ミヤギテレビ） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1Zl94NF9oOXVZR0k0REdIN2M2cVllb1Rwd0pEeW95bVJ6R1dHUGxkUkhoSFFzUkdGU3lqRUhHeDBzN3NLaDUtZlB6QnJOZ3pNVktHS3F5QlNacHNfSElNZVE3dEhoMjQyeEhkaEtTSTFUSmxCMUNtY1RTRVBLUk0?oc=5",
+      "title": "「市民の意見聞き事業の再考を」仙台市が整備進める複合施設めぐり市民団体が署名提出＜宮城・仙台＞(ミヤギテレビ)",
+      "link": "https://news.yahoo.co.jp/articles/efa427a6c3c0b773eca6b2a1d86463fb2bf8591a?source=rss",
       "date": "12/24 18:41",
       "pub_ts": 1798105261.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "仙台市が整備を進める音楽ホールと震災伝承拠点の複合施設について、市民団体が、市民の意見を聞き事業を再考するよう求める署名を仙台市に提出しました。署名を提出したのは、大学教授などでつくる「青葉山複合施設",
+      "source": "ミヤギテレビ",
+      "source_key": "mmt",
+      "emoji": "📺"
     },
     {
       "title": "クリスマスイブに洋菓子店はケーキ作りで大忙し　物価高でも価格維持＜宮城・仙台＞(ミヤギテレビ)",
@@ -642,16 +1042,6 @@
       "emoji": "📺"
     },
     {
-      "title": "今週末行きたい！宮城県内で12月26日・27日に開催中のおすすめイベント5選（ウォーカープラス） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92MG9mdEx1TlBwVGlZRjV0OFhRTW5zY1NYeVVqdDlzUVRGMms3TGhpSVR2eVVvX09tZFJKa1FwRnlrUGZxWGI3UWFfNV9xQWRKUVFJU3RQdWlDQlBZejJ4eXdBeEZ3TzJhOHpDZGdJNjRzMEQzSzdQbElJalU2Q2c?oc=5",
-      "date": "12/24 18:40",
-      "pub_ts": 1798105200.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
       "title": "乗用車と自転車が衝突　自転車に乗っていた男性が意識不明の重体 車を運転していた81歳の男を逮捕＜宮城・仙台＞(ミヤギテレビ)",
       "link": "https://news.yahoo.co.jp/articles/55339444c89fff7607069d8df1cf65aded6d00bc?source=rss",
       "date": "12/24 18:39",
@@ -672,14 +1062,14 @@
       "emoji": "📺"
     },
     {
-      "title": "仙台大学附属明成の男子女子 聖和学園の女子が熱戦 高校バスケットボール全国大会ウインターカップ（khb東日本放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ja3k2RGFMSTRvcmZVT1BTUDVoVEF6a1BEcDNRRUE2dGJuM3NtWUJtTjI5SFc1bTdvWVRhcHM3YndwUmM4dEJJNWRQVE9JT0lxTFdIdlpzd0hCRmxJXzRfQmlvc19malN5ZVMzby1acHVDV2Zhc2hZT2hmU3oyQkk?oc=5",
+      "title": "仙台大学附属明成の男子女子　聖和学園の女子が熱戦　高校バスケットボール全国大会ウインターカップ(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/334c805d6e8c1976190b2795491446127c7b5d7f?source=rss",
       "date": "12/24 17:41",
       "pub_ts": 1798101692.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "高校バスケットボールの全国大会、ウインターカップが東京都で開幕し、仙台大学附属明成の男子と女子が２３日、それぞれ初戦に臨みました。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
     },
     {
       "title": "2025年度宮城県内の学校　いじめ件数は減少も　「いじめ重大事態」1000人あたりの発生件数は全国平均の約2倍(tbc東北放送)",
@@ -712,14 +1102,14 @@
       "emoji": "📺"
     },
     {
-      "title": "【転落死亡事故を受け】女川原子力発電所に宮城県や地元自治体などが立ち入り調査（tbc東北放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vUXc1TFNZY0V0bFBsbURVY2hvNVNVLWF6RE1ZZHdnVDRMdWdaRndFdmlLZ043dUdRS1ZBSzNOUEdBYllpTi03T3I0VVRIcVFtRGRTQXpBSHRPcmJqTmNSbWlBYlhHamlqX1dKdjJoWkQzZms4MXlmM3V1eXVtQzQ?oc=5",
+      "title": "【転落死亡事故を受け】女川原子力発電所に宮城県や地元自治体などが立ち入り調査(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/eb3f80da21ab58d509f35747cc5f60d4bc3771d5?source=rss",
       "date": "12/24 17:25",
       "pub_ts": 1798100726.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "2026年10月、東北電力の女川原子力発電所で発生した転落死亡事故を受け、宮城県や地元自治体などによる立入調査が行われ、再発防止の徹底を求めました。【写真を見る】【転落死亡事故を受け】女川原子力発電所",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
     },
     {
       "title": "ケーキ店はクリスマスで大盛況　原材料費の高騰で値上げも　小さい4号サイズのホールケーキ販売で対応　宮城(tbc東北放送)",
@@ -730,16 +1120,6 @@
       "source": "TBC東北放送",
       "source_key": "tbc",
       "emoji": "📺"
-    },
-    {
-      "title": "あす25日はペルーの海が宮城県にホワイト・クリスマスをもたらす（小杉浩史） - エキスパート - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS3FabXRPaEg2MFFodmhuRExrUVhDVjI4ZTVjRmVPSXBUSzFkbTlrUzlYSF90OUs2WlRSVVJuTXdXWXlibGo5bFUxQnNhcFB6eDZNWDNxVmhBVElQbWg4RUd3a2NvOFQ3ZV94NlQzb3huLUlMa25RcHFDNTdiSENTZzh5Yi1qYzBt?oc=5",
-      "date": "12/24 17:02",
-      "pub_ts": 1798099328.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
     },
     {
       "title": "起業やまちづくり　地域に根差した人材育成を　東北学院大学と仙台市が連携協定(khb東日本放送)",
@@ -772,16 +1152,6 @@
       "emoji": "📺"
     },
     {
-      "title": "東北 クリスマスは平地も大雪のおそれ 仙台も積雪10センチ以上か 年末年始寒波（日本気象協会tenki.jp） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRXzQ5MGg3clVudXBOVUE1VzZwLWJEc2FGT0c5Tk1JN202VGJRbDRkcjZ0MFBtcXRWT25aZTlfWl9va045R0ZJNTFxV1M5dWNhbzl4Y1VNU2tacXJ2Q1BKY3puelZFcFNOQVpaRDlUVDB0SlE2eGV3Slh1SkVKYzg?oc=5",
-      "date": "12/24 16:49",
-      "pub_ts": 1798098593.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
       "title": "価格高騰が続く卵　特別養護老人ホームなどにプレゼント　宮城・蔵王ファーム(khb東日本放送)",
       "link": "https://news.yahoo.co.jp/articles/de1c41d99926a4714f4a914e84af5ab4e14e7f3b?source=rss",
       "date": "12/24 16:44",
@@ -790,16 +1160,6 @@
       "source": "khb東日本放送",
       "source_key": "khb",
       "emoji": "📺"
-    },
-    {
-      "title": "自転車が乗用車にはねられる 30代男性が意識不明の重体 仙台市（テレビ朝日系（ANN）） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiY3RfRHhpRU92Mi1YdzhweXdKNVpwd1RVWl9pT1d3ZzhFTktYUGVkUEZtQkhDbTJBdUFXU1Ntc29MWUVVV0hhTmhuX3ROX3lxRDdyOTQ0MTlvdlY3NUlfcERXVzdISzFkNFAyeFZBVS1yTXY5dzBXRUYxbXM3Zkk?oc=5",
-      "date": "12/24 16:44",
-      "pub_ts": 1798098255.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
     },
     {
       "title": "養鶏場のサンタからタマゴ5000個とクリスマスケーキの贈り物　宮城・白石市(tbc東北放送)",
@@ -812,14 +1172,14 @@
       "emoji": "📺"
     },
     {
-      "title": "交差点で自転車に乗用車が突っ込む 30代男性が電柱と車にはさまれ意識不明の重体 仙台・宮城野区幸町（tbc東北放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nOEJwTVNwLWNGcG1TWnNiRzVTeWYxODQtS2EyMUotMWtpZTM0ekVrVWQ4SzFadEQ1VTVTckV0Q3BIU2RnQURjNVljcDFJa2RkODI5Q1FnQ3hkajdGOWREOVZzeFdiTHh1UGhRdFppWThydEhlMi00dnFJM3NmUk0?oc=5",
+      "title": "交差点で自転車に乗用車が突っ込む　30代男性が電柱と車にはさまれ意識不明の重体　仙台・宮城野区幸町(tbc東北放送)",
+      "link": "https://news.yahoo.co.jp/articles/7597670f4c70e05bee87b3def8add0ba35bc4682?source=rss",
       "date": "12/24 15:50",
       "pub_ts": 1798095026.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "24日午前、仙台市宮城野区の市道交差点で自転車の男性が乗用車にはねられ、意識不明の重体です。男性ははねられた後、10メートルほど車に引きずられたと見られています。【写真を見る】交差点で自転車に乗用車が",
+      "source": "TBC東北放送",
+      "source_key": "tbc",
+      "emoji": "📺"
     },
     {
       "title": "「性的な侵襲極めて大きい行為」供述変遷も検察側が厳しく指摘 性的暴行の罪に問われる僧侶に拘禁６年求刑(仙台放送)",
@@ -842,16 +1202,6 @@
       "emoji": "📺"
     },
     {
-      "title": "自転車の男性が乗用車にはねられ重体 車運転の81歳逮捕 仙台・幸町 - 河北新報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKYWlWdThPVWRJV3h2U2JzQUJ5R2RIeURDYUxPWEVERlRnQ2hRbG1EZGlreDlqVEtiR2llclZwZVBlSnM1TzVmNWswcGJrdTFHN1JmQzNyVkVqSTg?oc=5",
-      "date": "12/24 12:53",
-      "pub_ts": 1798084387.0,
-      "summary": "",
-      "source": "河北新報",
-      "source_key": "kahoku",
-      "emoji": "📰"
-    },
-    {
       "title": "地域課題解決や人材育成に向け仙台市と東北学院が包括連携協定 ＜宮城＞(ミヤギテレビ)",
       "link": "https://news.yahoo.co.jp/articles/17a692838261d772fc66958e60c6ed8436bb14cc?source=rss",
       "date": "12/24 12:37",
@@ -872,14 +1222,14 @@
       "emoji": "📺"
     },
     {
-      "title": "【続報】仙台市宮城野区で男性が車の下敷きに「車が止まらなかった」意識不明の状態で男性が搬送（仙台放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FbGZsNXUxVnVHUnhNVHBpWTJ6VDVSZkZ6Vkl0bTd0YTJvM1JRR3BqM3dOVGg4bDlBNGl5TzdNS1BEYjFOWHVxXzlUa3JGVTNsdFJ0NUR4YURkZENiRjdjOGg5N290azR3dHVCUDhSdmpja1ZDZWJpVlVPS2pXUXc?oc=5",
+      "title": "【続報】仙台市宮城野区で男性が車の下敷きに「車が止まらなかった」意識不明の状態で男性が搬送(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/cfd9f4b9699204b03f1a0c4a0cc1c4157f0d627c?source=rss",
       "date": "12/24 12:01",
       "pub_ts": 1798081261.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "警察などによりますと１２月２４日午前１０時半過ぎ、仙台市宮城野区で２０代くらいの男性が乗用車の下敷きになる事故があり、意識不明の状態で病院に運ばれました。消防によりますと２４日午前１０時３５分ごろ、宮",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
     },
     {
       "title": "８０代の母親の遺体を１１月下旬ごろから自宅で放置し遺棄か　太白区の無職の男（６０）を逮捕〈仙台市〉(仙台放送)",
@@ -912,14 +1262,14 @@
       "emoji": "📺"
     },
     {
-      "title": "自転車の男性が乗用車にはねられ意識不明 仙台・宮城野区（khb東日本放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xZG0xZklGX1RSN2Myby1UcGNpaUhhdjZBWjVXTGQ1MVJFUmlGTm9IM3RsWktteWMwaXRhSTVyQkc2NzZMYVVULUJNN3hOeUFIcm5XNkZvcmcybUZTbG5jVnVsdGM5OXBLWEZYWTJlWV9xRTlONjhGNUFNb0tWWUk?oc=5",
+      "title": "自転車の男性が乗用車にはねられ意識不明　仙台・宮城野区(khb東日本放送)",
+      "link": "https://news.yahoo.co.jp/articles/b885e7fa30553d7b11d725d99018eef262faa989?source=rss",
       "date": "12/24 11:49",
       "pub_ts": 1798080551.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
+      "summary": "２４日午前、仙台市宮城野区で自転車の３０代男性が乗用車にはねられ、意識不明の重体です。",
+      "source": "khb東日本放送",
+      "source_key": "khb",
+      "emoji": "📺"
     },
     {
       "title": "インフルエンザ 3週連続で“警戒を要するレベル” 宮城 - NHKニュース",
@@ -932,34 +1282,14 @@
       "emoji": "📡"
     },
     {
-      "title": "【速報】「歩行者が車の下敷きになっている」２０代くらいの男性が意識不明の状態〈仙台市〉（仙台放送） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NbGYzVkUwT0xaNXEwSTA4ZFRjeDJXZUZud3BIUGJOTzQxYmtCVFAzNy1ReWJRUHhCN1loNjdIdDg3T1Y4SURXSHBLekhxLWZ0anhSZFNua3FZeHdJbXB5NHVsb0Z3Q3hKbWl1ZC1XaWl1Z050WTFDNGxGS3pGSkU?oc=5",
+      "title": "【速報】「歩行者が車の下敷きになっている」２０代くらいの男性が意識不明の状態〈仙台市〉(仙台放送)",
+      "link": "https://news.yahoo.co.jp/articles/d81911798a0428699c29a1e1e4633be22a25ac51?source=rss",
       "date": "12/24 10:58",
       "pub_ts": 1798077481.0,
-      "summary": "",
-      "source": "Yahoo!ニュース",
-      "source_key": "yahoo",
-      "emoji": "🗞️"
-    },
-    {
-      "title": "【青葉区】あのパンケーキのお店で昼から飲み放題付きの宴会ができるみたい！ - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xdHZXY2piems4a2h2aG9PRXlLdm9iMWFzdzdjb1BDSUFiUFNpZXVJWEQwQXdLeUZFakxfbFJWZjR6TzVoSjlCb3pYcTVFanE2ZVJUTXk0am1FWkV4?oc=5",
-      "date": "12/24 10:17",
-      "pub_ts": 1798075073.0,
-      "summary": "",
-      "source": "仙台つーしん",
-      "source_key": "tushin",
-      "emoji": "🍜"
-    },
-    {
-      "title": "宮城で建築資材を運搬する会社が破産 - 河北新報オンライン",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WNmh6bUU1ZXJpSWw2ZjBKZzNZelpjS1lWRlhIRE9JdWRla0lBME56THB2V2FsVnJWYi1sSG5sY2hDTkVoR1lvQlpPZlZUUHBHX1lJaE1sc0FIMTA?oc=5",
-      "date": "12/24 09:45",
-      "pub_ts": 1798073100.0,
-      "summary": "",
-      "source": "河北新報",
-      "source_key": "kahoku",
-      "emoji": "📰"
+      "summary": "消防によりますと、きょう１２月２４日午前１０時３５分ごろ、仙台市宮城野区幸町３丁目で、「車と歩行者の事故があり、２０代くらいの男性が車の下敷きになっている」と１１９番通報がありました。消防が現場で救助",
+      "source": "仙台放送",
+      "source_key": "ox",
+      "emoji": "📺"
     },
     {
       "title": "【岩沼市】油そば専門店『油屋一門』が、オープンしてるみたい。 - 仙台つーしん",
@@ -1492,16 +1822,6 @@
       "emoji": "📺"
     },
     {
-      "title": "【富谷市】『仙台太白 蓮台寺だんごっこ』が、2026年12月26-28日に催事出店。 - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zWjdPcUlFMjB2V2VYUU52aUxVWjRzWE9remZhWFZYY2JYN0JaVC1zX2pkV0RvcGFwb1kxQk9nT3lRUkRwZ0RfaXdfZjdKSFJONnMzZVkzb1dGeW9Y?oc=5",
-      "date": "12/23 06:57",
-      "pub_ts": 1797976664.0,
-      "summary": "",
-      "source": "仙台つーしん",
-      "source_key": "tushin",
-      "emoji": "🍜"
-    },
-    {
       "title": "【青葉区】錦ケ丘ヒルサイドモール内の広瀬図書館（臨時窓口）と、返却用ブックポストが年末年始に閉鎖に。 - 仙台つーしん",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VbXBpMVZfSGhuNWFwRWp0Ym4zZFEtS3lHclAwcGdZb3RxdXpIWFFRZC1TVnR5amNfOU9tcGtJMFY5NTFvZGN0dUhKdm9TcGlueFNJSEhBblBjcGRr?oc=5",
       "date": "12/23 06:56",
@@ -1530,16 +1850,6 @@
       "source": "仙台つーしん",
       "source_key": "tushin",
       "emoji": "🍜"
-    },
-    {
-      "title": "仙台出身 卓球 張本智和選手が１年ぶりの帰郷 てれまさ生出演 - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41bjhDZFI3cUd0YzVfbmJsTFlJZDNtWkpjbEpZSXg5NEhVQlhBWXhsS1BZQmJEMGRXMHRxdGFSWjRMRXJTUkRGempHVThxaGlXb0NyT0UyQlVOX0IwUTgw?oc=5",
-      "date": "12/22 23:20",
-      "pub_ts": 1797949200.0,
-      "summary": "",
-      "source": "NHK東北",
-      "source_key": "nhk",
-      "emoji": "📡"
     },
     {
       "title": "愛知県強盗傷害　仙台市内の少年4人の少年審判開始決定(tbc東北放送)",
@@ -1712,16 +2022,6 @@
       "emoji": "📺"
     },
     {
-      "title": "【特集】舞台は障がいのあるスタッフが生き生きと働くレストラン　絵本に込められた思い〈宮城〉(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/87b8b727ae307064ee4c16113a19b16dded7aae6?source=rss",
-      "date": "12/22 19:12",
-      "pub_ts": 1797934320.0,
-      "summary": "障がいのある人が働く仙台のレストランを舞台にした絵本。そのレストランでは、それぞれの持ち場で職人が生き生きと働いています。どんなレストランなのか？そして、絵本に込められた思いとは―。※詳しくは動画をご",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
-      "emoji": "📺"
-    },
-    {
       "title": "農作物を育てながら発電　仙台市の農業法人が営農型太陽光発電を稼働　障がい者の賃金向上へつなげる(仙台放送)",
       "link": "https://news.yahoo.co.jp/articles/46dcfe2227a7c04ecdda2f8ad6d0cd06352adb30?source=rss",
       "date": "12/22 19:10",
@@ -1872,16 +2172,6 @@
       "emoji": "📺"
     },
     {
-      "title": "「基本設計見直さずコスト削減」郡仙台市長　事業費が膨らんだ仙台市の複合施設について方針(khb東日本放送)",
-      "link": "https://news.yahoo.co.jp/articles/7291b18b5bf09582fc9dbbf0ecf746c57a2f9bbd?source=rss",
-      "date": "12/22 16:44",
-      "pub_ts": 1797925461.0,
-      "summary": "仙台市が計画する複合施設の事業費について、郡市長は基本設計は見直さずにコストを削減する方針を示しました。",
-      "source": "khb東日本放送",
-      "source_key": "khb",
-      "emoji": "📺"
-    },
-    {
       "title": "【判決】国道を159kmで暴走　同乗者に腎臓損傷の怪我させた被告に執行猶予付き有罪　仙台地方裁判所(tbc東北放送)",
       "link": "https://news.yahoo.co.jp/articles/cd38b29639bde9cb1abe4bc06a1609635a94a322?source=rss",
       "date": "12/22 15:40",
@@ -1912,26 +2202,6 @@
       "emoji": "📺"
     },
     {
-      "title": "泉区に観光いちご農園が2027年1月5日にオープンするみたい。 - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52U1hNN0lMWXNrLXZyMURaSWw3NGtTNU9DWEhXMUdpaEY4azRDb3dnRDhQOEtPZnE0QW5EZjA1dXZaN2FCcF9Fd21yV3FIREs4LW9mcjRtM0RPZ2N2?oc=5",
-      "date": "12/22 13:58",
-      "pub_ts": 1797915525.0,
-      "summary": "",
-      "source": "仙台つーしん",
-      "source_key": "tushin",
-      "emoji": "🍜"
-    },
-    {
-      "title": "「今シーズン一番の冷え込み」“冬至の朝”仙台や駒ノ湯で氷点下に＜宮城＞(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/bfdb8cc453dda9aef9151f2eafb44403d82b20ad?source=rss",
-      "date": "12/22 12:23",
-      "pub_ts": 1797909780.0,
-      "summary": "12月22日は二十四節気の冬至、一年で最も昼間の時間が短くなる日です。朝の最低気温は仙台で氷点下2.6℃など、ほとんどの地点で今シーズン一番の冷え込みとなりました。12月22日朝の仙台市内では、駐車場",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
-      "emoji": "📺"
-    },
-    {
       "title": "「どうしてこうなったのか」郡和子仙台市長　仙台市複合施設の事業費786億円「縮減」目指す考え(tbc東北放送)",
       "link": "https://news.yahoo.co.jp/articles/89a2599a56aadce0de21496a7cf3692329a6aeae?source=rss",
       "date": "12/22 12:14",
@@ -1952,16 +2222,6 @@
       "emoji": "📺"
     },
     {
-      "title": "仙台市が整備を進める音楽ホールなどの複合施設“基本設計の見直し”をせずに機能の縮小を検討へ＜宮城・仙台＞(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/603b80d42e79cb3664eda23c6b84606aead46b94?source=rss",
-      "date": "12/22 12:08",
-      "pub_ts": 1797908880.0,
-      "summary": "整備費が上振れしている仙台市の音楽ホールなどの複合施設について、郡市長は12月22日、これまでの基本設計の見直しをせずに、縮小を検討していく考えを明らかにしました。仙台市 郡和子市長「基本設計まで見直",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
-      "emoji": "📺"
-    },
-    {
       "title": "郡市長「基本設計をやり直すということはない」と維持を強調　総事業費７８６億円の仙台市複合施設(仙台放送)",
       "link": "https://news.yahoo.co.jp/articles/aa175e9d9bde33c600f718e18a3de55120e5593d?source=rss",
       "date": "12/22 12:06",
@@ -1969,56 +2229,6 @@
       "summary": "総事業費が７８６億円に膨らんでいる仙台市の複合施設について、郡市長は施設のコンセプトなど「基本設計」を見直す考えはないと述べ、機能面の見直しなどで事業費の削減する考えを強調しました。仙台市 郡市長「実",
       "source": "仙台放送",
       "source_key": "ox",
-      "emoji": "📺"
-    },
-    {
-      "title": "本格オートロウリュウサウナを備えた温浴施設が石巻に12月26日オープン！ - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYUGFIZjF6Z0xhaXhkcGJqNXR4SzV2Tm1OcTRyb2thN1l0NEVfTGtTZzQ2b3hvNzJRU0wwY3Frcm9HUFYyZUtiUlZPTkZKdVVnRWFWd1UtWE5zcHBy?oc=5",
-      "date": "12/22 11:58",
-      "pub_ts": 1797908313.0,
-      "summary": "",
-      "source": "仙台つーしん",
-      "source_key": "tushin",
-      "emoji": "🍜"
-    },
-    {
-      "title": "渡り鳥コクガンの飛来数を調査　ラムサール条約湿地の宮城・志津川湾(khb東日本放送)",
-      "link": "https://news.yahoo.co.jp/articles/c344a18a0847e21225c04d50dbf4e7091fcf6532?source=rss",
-      "date": "12/22 11:50",
-      "pub_ts": 1797907800.0,
-      "summary": "宮城県南三陸町の志津川湾で、毎年越冬のために訪れる渡り鳥コクガンの飛来数調査が行われました。",
-      "source": "khb東日本放送",
-      "source_key": "khb",
-      "emoji": "📺"
-    },
-    {
-      "title": "入院先の病室で布団に放火した疑い　８０歳の男を逮捕　宮城・大崎市(khb東日本放送)",
-      "link": "https://news.yahoo.co.jp/articles/8d0624851f34c806cbda4d066824b04e7dce0f8d?source=rss",
-      "date": "12/22 11:48",
-      "pub_ts": 1797907707.0,
-      "summary": "入院先の病室で衣類に火をつけ布団に放火したとして、宮城県大崎市に住む８０歳の男が逮捕されました。",
-      "source": "khb東日本放送",
-      "source_key": "khb",
-      "emoji": "📺"
-    },
-    {
-      "title": "白石市で「がんばれ受験生展」 宮城 - NHKニュース",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hc244a2FJM1E1dzU5WGpXMEJwMXNiZ2Z4cmVuTUF6VWNTNnZrTFlHdDdIRVptREh0LVVVV3RXdVdtV2RiZUl5V2dSaUVhSEY3aWNvd2FMZEViTVU3RzZn?oc=5",
-      "date": "12/22 11:18",
-      "pub_ts": 1797905880.0,
-      "summary": "",
-      "source": "NHK東北",
-      "source_key": "nhk",
-      "emoji": "📡"
-    },
-    {
-      "title": "護憲派の憲法学者　東北大学名誉教授　92歳で死去(tbc東北放送)",
-      "link": "https://news.yahoo.co.jp/articles/975658f597060649d4f98bbd4b146bc0acdc6fd8?source=rss",
-      "date": "12/22 10:52",
-      "pub_ts": 1797904333.0,
-      "summary": "護憲派の憲法学者として知られる東北大学名誉教授の樋口陽一（ひぐち・よういち）さんが亡くなりました。92歳でした。【写真を見る】護憲派の憲法学者 東北大学名誉教授 92歳で死去樋口さんは仙台市出身で仙台",
-      "source": "TBC東北放送",
-      "source_key": "tbc",
       "emoji": "📺"
     },
     {
@@ -2042,26 +2252,6 @@
       "emoji": "🍜"
     },
     {
-      "title": "病室の布団に放火　入院中の男を建造物等以外放火の容疑で逮捕　宮城・大崎市(tbc東北放送)",
-      "link": "https://news.yahoo.co.jp/articles/68f9c0fc763ee18054f631ecf4c49e68527841d1?source=rss",
-      "date": "12/22 06:42",
-      "pub_ts": 1797889337.0,
-      "summary": "建造物等以外放火の疑いで逮捕されたのは宮城県大崎市に住む80歳の無職の男です。警察によりますと男は12月21日午後3時40分頃から午後4時40分頃までの間、入院中の大崎市内の病院内で衣類にライターで点",
-      "source": "TBC東北放送",
-      "source_key": "tbc",
-      "emoji": "📺"
-    },
-    {
-      "title": "【年末特集①】『断れなかった』闇バイトに加担した少年の後悔 子どもを犯罪から守るには…家庭と社会に求められる役割(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/822614e0a597dc20c086d334f0cd6f406b10e86e?source=rss",
-      "date": "12/21 19:50",
-      "pub_ts": 1797850200.0,
-      "summary": "闇バイトで実行役を集めた“ルフィ”事件では、12月にボスとされる男に異例の死刑判決が下されました。そして11月には、闇バイトとみられる仙台の中高生4人が愛知県まで行き強盗傷害事件に関わったとして逮捕さ",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
-      "emoji": "📺"
-    },
-    {
       "title": "宮城・岩沼市のアパートで同居男性殺害容疑で逮捕・送検の２６歳女　鑑定留置始まる〈宮城〉(仙台放送)",
       "link": "https://news.yahoo.co.jp/articles/7aeb9b8318dc7a208747e67e9f3dbaeaab187e8b?source=rss",
       "date": "12/21 19:47",
@@ -2069,16 +2259,6 @@
       "summary": "２０２６年１２月、宮城県岩沼市のアパートで同居する男性を殺害したとして逮捕・送検された女（２６）について、仙台地方検察庁は、刑事責任能力を調べるための鑑定留置を始めました。自称派遣社員の女（２６）は、",
       "source": "仙台放送",
       "source_key": "ox",
-      "emoji": "📺"
-    },
-    {
-      "title": "同居の27歳男性を殺害した疑い　26歳女の鑑定留置始まる　刑事責任能力を調べる〈宮城・岩沼市〉(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/c94b8f06122e9292ebbd39093726426642e9d2b9?source=rss",
-      "date": "12/21 19:40",
-      "pub_ts": 1797849601.0,
-      "summary": "宮城県岩沼市のアパートで、同居していた27歳の男性を殺害した疑いで逮捕・送検された26歳の女について、仙台地検が鑑定留置を始めたことがわかりました。岩沼市南長谷に住む自称派遣社員の女（26）は、12月",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
       "emoji": "📺"
     },
     {
@@ -2132,16 +2312,6 @@
       "emoji": "📺"
     },
     {
-      "title": "「中に人がいるかも」留守の住宅で室外機が動き…家族が通報 21歳男と17歳少年を住居侵入容疑で現行犯逮捕〈仙台市泉区〉(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/b028a57810bd9096b043720cfa0180f9209e34b0?source=rss",
-      "date": "12/21 19:27",
-      "pub_ts": 1797848820.0,
-      "summary": "仙台市泉区で留守中の住宅に侵入したとして、21歳の男と17歳の少年が住居侵入の疑いで現行犯逮捕されました。逮捕されたのは住所・職業ともに自称で、山形市嶋北のアルバイトの男（21）と、山形市に住む無職の",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
-      "emoji": "📺"
-    },
-    {
       "title": "石巻市の震災遺構「大川小学校」語り部ガイド１０年　延べ１１万５９２２人が参加〈宮城〉(仙台放送)",
       "link": "https://news.yahoo.co.jp/articles/3924ec8bd87c6653af3d9e765988d567f6689977?source=rss",
       "date": "12/21 19:16",
@@ -2170,46 +2340,6 @@
       "source": "仙台つーしん",
       "source_key": "tushin",
       "emoji": "🍜"
-    },
-    {
-      "title": "楽天・村林が1億4500万円で更改＜宮城＞(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/0b585f7edd87d087dc0e800bbc9f63a39effe042?source=rss",
-      "date": "12/21 18:56",
-      "pub_ts": 1797846960.0,
-      "summary": "村林選手は今シーズン、セカンド・サード・ショートと内野の複数ポジションを守りながら、137試合に出場。中でも得点圏打率はリーグ1位の3割5分4厘を記録するなど、驚異的な勝負強さを発揮しました。",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
-      "emoji": "📺"
-    },
-    {
-      "title": "「ニセ同窓会長詐欺」320万円だまし取られる“わずか2時間で被害”メールとSNS駆使した巧妙な手口(tbc東北放送)",
-      "link": "https://news.yahoo.co.jp/articles/0415be7de59d39be12996e1b1608607ea77b4bf9?source=rss",
-      "date": "12/21 18:26",
-      "pub_ts": 1797845175.0,
-      "summary": "宮城県仙台市にある仙台高校の卒業生らで作る同窓会が、積立金など320万円をだまし取られる被害に遭っていたことがわかりました。【写真を見る】「ニセ同窓会長詐欺」320万円だまし取られる“わずか2時間で被",
-      "source": "TBC東北放送",
-      "source_key": "tbc",
-      "emoji": "📺"
-    },
-    {
-      "title": "「炎と煙が出ている」青葉区の建設中マンションで火災 作業員全員避難でけが人なし＜仙台＞(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/6d01b45e978ad1bff59994cdefb780c6af4d89b3?source=rss",
-      "date": "12/21 18:24",
-      "pub_ts": 1797845040.0,
-      "summary": "12月21日午後、仙台市青葉区の建設中のマンションで火事がありました。けがをした人はいませんでした。消防によりますと21日午後1時40分頃、青葉区片平1丁目の建設中のマンションで「炎と煙が出ている」と",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
-      "emoji": "📺"
-    },
-    {
-      "title": "陸自『私的訓練』で隊員死亡 新たに着任した東北方面総監が死亡当日の報告を明らかに(ミヤギテレビ)",
-      "link": "https://news.yahoo.co.jp/articles/09b89bd706d9b47dac935efbc061be532b53d4da?source=rss",
-      "date": "12/21 18:23",
-      "pub_ts": 1797844980.0,
-      "summary": "陸上自衛隊 東北方面総監部のトップに青木 誠 陸将が着任し、12月21日に仙台駐屯地で会見を開きました。前任は「私的訓練」で死亡した隊員が所属していた青森の第9師団の師団長で、隊員が亡くなった当日に報",
-      "source": "ミヤギテレビ",
-      "source_key": "mmt",
-      "emoji": "📺"
     },
     {
       "title": "【12/27放送】よみがえる新日本紀行 東北各県で一挙放送【宮城は松島】 - NHK",
@@ -2242,16 +2372,6 @@
       "emoji": "📡"
     },
     {
-      "title": "「1時間以上の指導も」40代課長級職員を“パワハラ行為”で減給5か月の懲戒処分　宮城・南三陸町(tbc東北放送)",
-      "link": "https://news.yahoo.co.jp/articles/77e9857435007d5caea79e48a9170e5f5a094a9d?source=rss",
-      "date": "12/21 16:02",
-      "pub_ts": 1797836534.0,
-      "summary": "宮城県南三陸町は、複数の部下の職員に対して長時間にわたり威圧的な指導をするなどパワハラ行為をしたとして課長級の職員を減給の懲戒処分としました。【写真を見る】「1時間以上の指導も」40代課長級職員を“パ",
-      "source": "TBC東北放送",
-      "source_key": "tbc",
-      "emoji": "📺"
-    },
-    {
       "title": "北海道・三陸沖後発地震注意情報【宮城県全35市町村が対象】 - NHK",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZcE56VVhjS1NlSWl6dWRkTm5iaXNQT1hTdHZlX0hZTE85V29EaGtYS25xb2xiT0R1TEY4LWhFaEdlcF9RRVJXRVNEVzByR1Zad0xuVEVOX0Nac3dScUZCTF9BZnY?oc=5",
       "date": "12/21 14:48",
@@ -2269,16 +2389,6 @@
       "summary": "消防によりますと、きょう（２１日）午後１時４０分ごろ、仙台市青葉区片平１丁目のマンション建築現場で「建物から煙が出ている」と現場の作業員から１１９番通報がありました。消防がポンプ車など１４台を出して消",
       "source": "仙台放送",
       "source_key": "ox",
-      "emoji": "📺"
-    },
-    {
-      "title": "【速報】「新築マンションの工事現場から炎」ポンプ車など14台出動し消火活動　仙台・青葉区片平(tbc東北放送)",
-      "link": "https://news.yahoo.co.jp/articles/2733cbb183922bb48dd3d240cad94acb9562926a?source=rss",
-      "date": "12/21 14:13",
-      "pub_ts": 1797829992.0,
-      "summary": "21日午後、仙台市内の新築マンションの工事現場から火が出ました。消防が消火にあたっています。21日午後1時40分頃、仙台市青葉区片平1丁目で「新築マンションの工事現場から炎と煙が出ている」と工事の現場",
-      "source": "TBC東北放送",
-      "source_key": "tbc",
       "emoji": "📺"
     },
     {
@@ -2302,16 +2412,6 @@
       "emoji": "📺"
     },
     {
-      "title": "【石巻市】イオンモール石巻で、2027年1月17日をもって閉店をされるお店があるみたい。 - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yVmV3Wk1TTDFfLVR4c3BzRXkwbGJlNVNsN1dDdnozNXFUMm5YcUxuX0loZGVDYllPMHg4dmNjN09MTFNTY1hrS2xxQUduTzhuWVBmcks5Q2kyakY1?oc=5",
-      "date": "12/21 07:02",
-      "pub_ts": 1797804177.0,
-      "summary": "",
-      "source": "仙台つーしん",
-      "source_key": "tushin",
-      "emoji": "🍜"
-    },
-    {
       "title": "【泉区】泉区役所新庁舎内に2027年1月中を目処にオープン予定の『ローソン』の改装工事が行われているみたい。 - 仙台つーしん",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tUk8zaHhkWWVueW1PSEZPOWpnWmJpeFJIb00xWGlFc1MzcDhyR2NTZHRSdExaMHZlOFFSNUp2eGpUVEpnaWhXUFp5YjQ2RlFoRnlhR0VXQ2FXd3du?oc=5",
       "date": "12/20 21:00",
@@ -2330,26 +2430,6 @@
       "source": "仙台つーしん",
       "source_key": "tushin",
       "emoji": "🍜"
-    },
-    {
-      "title": "新人三つ巴の争い　丸森町長選挙投票進む　１６年ぶりの選挙戦〈宮城〉(仙台放送)",
-      "link": "https://news.yahoo.co.jp/articles/162023839ce0d28b8e2f5c433edcceb306137576?source=rss",
-      "date": "12/20 18:33",
-      "pub_ts": 1797759181.0,
-      "summary": "任期満了に伴う宮城県・丸森町の町長選挙は、２０日が投開票です。投票はこのあと午後６時に締め切られ、即日開票されます。丸森町長選挙に立候補しているのは届け出順に、いずれも無所属で新人の元町議会議員、鈴木",
-      "source": "仙台放送",
-      "source_key": "ox",
-      "emoji": "📺"
-    },
-    {
-      "title": "「家族みんなアワビ大好き」年末恒例「歌津あわび祭り」開催　市価の３割引きで販売〈宮城〉　(仙台放送)",
-      "link": "https://news.yahoo.co.jp/articles/0e74d3fa2e554dbb08df6094ff33a16afcede611?source=rss",
-      "date": "12/20 18:29",
-      "pub_ts": 1797758941.0,
-      "summary": "今が旬の活アワビを市価よりも安く販売する年末恒例の「歌津あわび祭り」が宮城県南三陸町で開かれました。「あわび祭り」は震災後、現在の上皇・上皇后が東北で最初の被災地訪問として歌津を訪れたことに感謝し、地",
-      "source": "仙台放送",
-      "source_key": "ox",
-      "emoji": "📺"
     },
     {
       "title": "仙台89ERS NHK仙台放送局でパブリック・ビューイング - NHKニュース",
@@ -2372,30 +2452,10 @@
       "emoji": "🍜"
     },
     {
-      "title": "「(火は)すごい勢いだった」仙台市青葉区の住宅街で火事　木造2階建て住宅1棟が全焼けが人なし(仙台放送)",
-      "link": "https://news.yahoo.co.jp/articles/6995e57c836fb6fb0629855ab67e19f6d6cac27c?source=rss",
-      "date": "12/20 12:04",
-      "pub_ts": 1797735841.0,
-      "summary": "１９日午後、仙台市青葉区で、住宅１棟が全焼する火事がありました。この火事で、けがをした人はいませんでした。１９日午後５時ごろ、青葉区貝ケ森１丁目の会社員・木村健一さんの住宅から火が出ました。近くに住む",
-      "source": "仙台放送",
-      "source_key": "ox",
-      "emoji": "📺"
-    },
-    {
       "title": "【若林区】霞目の『中華そば煖々』が、2026年12月29日で閉店。翌年2月以降に新たな中華そば店が出店か。 - 仙台つーしん",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vZHlsbGR5d19GMUlia0xzZ01XTkNsdGRKZG9pSjNYbHh2Yzh3VzQwcmZMVWE2U3N5SDM2SllqSThNTjR2WU9Fd1NMekZsYmtwbVFRR2lhZWplRFBL?oc=5",
       "date": "12/20 09:20",
       "pub_ts": 1797726008.0,
-      "summary": "",
-      "source": "仙台つーしん",
-      "source_key": "tushin",
-      "emoji": "🍜"
-    },
-    {
-      "title": "【太白区】秋保のホテル2館が、2027年1月11-14日にかけて全館休業に。 - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuTmVMVFVWcThLLXJZcTFPVGd3ejdKV1FxaU0ta0VfdzExalU1V1poeG1LT1htVndOS1pOaFV5UW13WG1OSUU3c1BQNFFCYlRZMmttVmd4T3d0bWxL?oc=5",
-      "date": "12/20 09:13",
-      "pub_ts": 1797725607.0,
       "summary": "",
       "source": "仙台つーしん",
       "source_key": "tushin",
@@ -2420,36 +2480,6 @@
       "source": "河北新報",
       "source_key": "kahoku",
       "emoji": "📰"
-    },
-    {
-      "title": "東北の次世代担う人材育成へ！事業アイデアを大学生が考案「せんだい共創ラボ」〈宮城〉(仙台放送)",
-      "link": "https://news.yahoo.co.jp/articles/2e5a54e41be263a40c1fe8018a5f2c9f3233a2c3?source=rss",
-      "date": "12/19 18:50",
-      "pub_ts": 1797673801.0,
-      "summary": "大学生たちが考えた、身近な課題の解決などにつなげる事業アイデアの発表会が、仙台市青葉区で開かれました。「せんだい共創ラボ」と題したこの取り組みは、東北の次世代を担う人材を育成しようと、ＮＴＴ東日本が主",
-      "source": "仙台放送",
-      "source_key": "ox",
-      "emoji": "📺"
-    },
-    {
-      "title": "「難しいのもあったけど上手に作れたらうれしい気持ちに」地域の伝統や風習学ぶお正月教室〈宮城・石巻市〉(仙台放送)",
-      "link": "https://news.yahoo.co.jp/articles/f4a4c66769d9ca99396afe5246ccf1e85b84a697?source=rss",
-      "date": "12/19 18:50",
-      "pub_ts": 1797673801.0,
-      "summary": "宮城県石巻市の広渕小学校では、地域の伝統を知ってもらおうと、小学生に正月飾り作りを体験してもらう「お正月教室」が開かれました。「お正月教室」には、１年生から６年生の児童約４０人が参加しました。この地区",
-      "source": "仙台放送",
-      "source_key": "ox",
-      "emoji": "📺"
-    },
-    {
-      "title": "【速報】「黒い煙が見える」仙台市青葉区の住宅街で火事　けが人なしか(仙台放送)",
-      "link": "https://news.yahoo.co.jp/articles/6d0ef67ebac44690e1b599c4a7ca76ec4dc6a6d8?source=rss",
-      "date": "12/19 18:21",
-      "pub_ts": 1797672061.0,
-      "summary": "消防によりますと、１９日午後５時ごろ、仙台青葉区貝ケ森１丁目で近くに住む人から「住宅から黒い煙が見える」と１１９番通報がありました。消防がポンプ車など１８台を出して消火にあたっていますが、２階建ての住",
-      "source": "仙台放送",
-      "source_key": "ox",
-      "emoji": "📺"
     },
     {
       "title": "入場無料！イオンモール新利府で親子で楽しめるイベントが開催されるみたい！ - 仙台つーしん",
@@ -2542,26 +2572,6 @@
       "emoji": "📡"
     },
     {
-      "title": "【青葉区】一番町で、『まちなか実証UNITE SENDAI Lab』を、2026年12月27日まで開催中！ - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44MTVLQ1pKMGJHbW1qUTFCZE1idkR6Sjl6S2dHN1hoX0hoUHlnREJSOFBlWG5sSmV1bUtSYzQtUE1heHc3bl9aVXJITzZlLXhURzYyU3hWaTNVaUJm?oc=5",
-      "date": "12/11 17:00",
-      "pub_ts": 1796976000.0,
-      "summary": "",
-      "source": "仙台つーしん",
-      "source_key": "tushin",
-      "emoji": "🍜"
-    },
-    {
-      "title": "藤崎で見つける！クリスマスに選びたい「天然石」と「コイン」のアクセサリーが並ぶイベントが開催されているみたい - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QZzJoRVhiZjgya3A4VmpMYVpPTi1Pam1TYVpweXhvbzBwNUhmZHV4NGd4X2Q2cGZiaXQ2UVFGYVZRa1ltOGhyZjRJNlktcGVTZXVzWGpfZkd0VmFy?oc=5",
-      "date": "12/11 17:00",
-      "pub_ts": 1796976000.0,
-      "summary": "",
-      "source": "仙台つーしん",
-      "source_key": "tushin",
-      "emoji": "🍜"
-    },
-    {
       "title": "仙台89ERSアウェイ戦を生中継！NHK仙台で大画面パブリックビューイング開催 - NHK",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5aTGNOcHNMWnBSQWdHSVc2MlhnVjBsMVFuMHFXckR6bUdlV2JhMlVFSm5ra0duTDJtRC1nYVZ5TmZWSDYzek8xcnkzdVZkTndCSEZMdWJnRU5LTXk3S3g2dWp6aGE?oc=5",
       "date": "12/11 17:00",
@@ -2582,10 +2592,20 @@
       "emoji": "📡"
     },
     {
-      "title": "長町のご当地ヒーロー「ナガマックス」がヤマダデンキTecc LIFE SELECT 仙台あすと長町店にやってくるみたい！ - 仙台つーしん",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1c2lHYURyLW9JMU41TV9OSnR3cVZFRkZnaVh4bWVKT2lsNTNqTDFTVVpzV1AwWmZDUlFYd2lqUWstOGx6VE11d2RGLTBWNmhBNFVXb3MycXZaRmI3?oc=5",
-      "date": "12/02 17:00",
-      "pub_ts": 1796198400.0,
+      "title": "【青葉区】一番町で、『まちなか実証UNITE SENDAI Lab』を、2026年12月27日まで開催中！ - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44MTVLQ1pKMGJHbW1qUTFCZE1idkR6Sjl6S2dHN1hoX0hoUHlnREJSOFBlWG5sSmV1bUtSYzQtUE1heHc3bl9aVXJITzZlLXhURzYyU3hWaTNVaUJm?oc=5",
+      "date": "12/11 17:00",
+      "pub_ts": 1796976000.0,
+      "summary": "",
+      "source": "仙台つーしん",
+      "source_key": "tushin",
+      "emoji": "🍜"
+    },
+    {
+      "title": "藤崎で見つける！クリスマスに選びたい「天然石」と「コイン」のアクセサリーが並ぶイベントが開催されているみたい - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QZzJoRVhiZjgya3A4VmpMYVpPTi1Pam1TYVpweXhvbzBwNUhmZHV4NGd4X2Q2cGZiaXQ2UVFGYVZRa1ltOGhyZjRJNlktcGVTZXVzWGpfZkd0VmFy?oc=5",
+      "date": "12/11 17:00",
+      "pub_ts": 1796976000.0,
       "summary": "",
       "source": "仙台つーしん",
       "source_key": "tushin",
@@ -2600,6 +2620,16 @@
       "source": "NHK東北",
       "source_key": "nhk",
       "emoji": "📡"
+    },
+    {
+      "title": "長町のご当地ヒーロー「ナガマックス」がヤマダデンキTecc LIFE SELECT 仙台あすと長町店にやってくるみたい！ - 仙台つーしん",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1c2lHYURyLW9JMU41TV9OSnR3cVZFRkZnaVh4bWVKT2lsNTNqTDFTVVpzV1AwWmZDUlFYd2lqUWstOGx6VE11d2RGLTBWNmhBNFVXb3MycXZaRmI3?oc=5",
+      "date": "12/02 17:00",
+      "pub_ts": 1796198400.0,
+      "summary": "",
+      "source": "仙台つーしん",
+      "source_key": "tushin",
+      "emoji": "🍜"
     },
     {
       "title": "NHK仙台アナウンサーが聞く 東日本大震災「未来への証言」 - NHK",
@@ -2643,13 +2673,13 @@
     }
   ],
   "debug_info": {
-    "Yahoo!ニュース": "✅ 50件 (https://news.google.com/rss/search?q=site:news.yahoo.co.jp+%E5%AE%AE%E5%9F%8E+OR+%E4%BB%99%E5%8F%B0&hl=ja&gl=JP&ceid=JP:ja)",
+    "NHK東北": "✅ 50件 (https://news.google.com/rss/search?q=NHK+%E5%AE%AE%E5%9F%8E+OR+%E4%BB%99%E5%8F%B0&hl=ja&gl=JP&ceid=JP:ja)",
+    "TBC東北放送": "✅ 50件 (https://news.yahoo.co.jp/rss/media/tbcv/all.xml)",
+    "ミヤギテレビ": "✅ 50件 (https://news.yahoo.co.jp/rss/media/mmt/all.xml)",
     "仙台放送": "✅ 50件 (https://news.yahoo.co.jp/rss/media/oxv/all.xml)",
     "khb東日本放送": "✅ 50件 (https://news.yahoo.co.jp/rss/media/khbv/all.xml)",
     "河北新報": "✅ 50件 (https://news.google.com/rss/search?q=site:kahoku.news&hl=ja&gl=JP&ceid=JP:ja)",
-    "仙台つーしん": "✅ 50件 (https://news.google.com/rss/search?q=site:sendai-tushin.jp&hl=ja&gl=JP&ceid=JP:ja)",
-    "NHK東北": "✅ 50件 (https://news.google.com/rss/search?q=NHK+%E5%AE%AE%E5%9F%8E+OR+%E4%BB%99%E5%8F%B0&hl=ja&gl=JP&ceid=JP:ja)",
-    "TBC東北放送": "✅ 50件 (https://news.yahoo.co.jp/rss/media/tbcv/all.xml)",
-    "ミヤギテレビ": "✅ 50件 (https://news.yahoo.co.jp/rss/media/mmt/all.xml)"
+    "Yahoo!ニュース": "✅ 50件 (https://news.google.com/rss/search?q=site:news.yahoo.co.jp+%E5%AE%AE%E5%9F%8E+OR+%E4%BB%99%E5%8F%B0&hl=ja&gl=JP&ceid=JP:ja)",
+    "仙台つーしん": "✅ 50件 (https://news.google.com/rss/search?q=site:sendai-tushin.jp&hl=ja&gl=JP&ceid=JP:ja)"
   }
 }
